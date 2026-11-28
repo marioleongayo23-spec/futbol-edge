@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-11-28T23:48:24.440220+01:00",
+  "generated_at": "2026-11-28T23:54:22.375359+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "25",
@@ -1314684,7 +1314684,7 @@
       "finished": false,
       "source": "football_data",
       "engine": "ensemble",
-      "updatedAt": "2026-11-28T23:48:19.375177+01:00",
+      "updatedAt": "2026-11-28T23:54:17.485535+01:00",
       "players": "pendiente_fuente_de_pago",
       "odds": "pendiente_odds_api",
       "h2h": [
@@ -1316008,8 +1316008,8 @@
           "official": false,
           "baseline_from_official_history": true
         },
-        "generated_at": "2026-11-28T23:48:19.375177+01:00",
-        "ts": "2026-11-28T23:48:19.375177+01:00",
+        "generated_at": "2026-11-28T23:54:17.485535+01:00",
+        "ts": "2026-11-28T23:54:17.485535+01:00",
         "fuente": "Último XI oficial disponible de cada equipo · pendiente de probable actualizado",
         "input_fingerprint": "56601ec092cd5d66",
         "cache_status": "recuperado_de_cache",
@@ -1316029,8 +1316029,8 @@
           }
         },
         "baseline_policy": "official_current > media_grounded > hybrid > last_official",
-        "source_updated_at": "2026-11-28T23:48:19.375177+01:00",
-        "current_squad_validated_at": "2026-11-28T23:48:24.440220+01:00",
+        "source_updated_at": "2026-11-28T23:54:17.485535+01:00",
+        "current_squad_validated_at": "2026-11-28T23:54:22.375359+01:00",
         "current_squad_conflicts": {
           "local": [
             "Luken Beitia"
@@ -1316964,10 +1316964,10 @@
         "fixture": {
           "source": "football_data",
           "source_id": "564764",
-          "available_at": "2026-11-28T22:48:19.375177+00:00",
+          "available_at": "2026-11-28T22:54:17.485535+00:00",
           "phase": "prematch",
           "quality": "observed",
-          "observed_at": "2026-11-28T22:48:19.375177+00:00"
+          "observed_at": "2026-11-28T22:54:17.485535+00:00"
         }
       },
       "source_refs": {
@@ -1736281,7 +1736281,7 @@
       "policy": "TTL dinámico por kickoff y créditos restantes"
     },
     "current_squads": {
-      "checked_at": "2026-11-28T23:48:24.440220+01:00",
+      "checked_at": "2026-11-28T23:54:22.375359+01:00",
       "season_context": 2026,
       "scope": "LaLiga+Segunda completas; Champions/próximos por fallback",
       "roster_ttl_hours": 24,
@@ -1736346,14 +1736346,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-11-28T23:48:24.440220+01:00",
+    "generated_at": "2026-11-28T23:54:22.375359+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 309,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-11-28T23:48:24.440220+01:00",
+        "available_at": "2026-11-28T23:54:22.375359+01:00",
         "coverage": {
           "covered": 309,
           "eligible": 309,
@@ -1736375,7 +1736375,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-11-28T23:48:24.440220+01:00",
+        "available_at": "2026-11-28T23:54:22.375359+01:00",
         "coverage": {
           "covered": 309,
           "eligible": 309,
@@ -1736396,7 +1736396,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-11-28T23:48:24.440220+01:00",
+        "available_at": "2026-11-28T23:54:22.375359+01:00",
         "coverage": {
           "covered": 256,
           "eligible": 309,
@@ -1736501,7 +1736501,7 @@
       {
         "feature": "lineups_absences_minutes",
         "source": "API-Football oficial + medios recientes + continuidad histórica + snapshots pre-match",
-        "available_at": "2026-11-28T23:48:19.375177+01:00",
+        "available_at": "2026-11-28T23:54:17.485535+01:00",
         "coverage": {
           "covered": 309,
           "eligible": 309,
@@ -1736522,7 +1736522,7 @@
       {
         "feature": "player_props",
         "source": "API-Football /players + XI probable/oficial; estimación trazable solo para huecos sin muestra",
-        "available_at": "2026-11-28T23:48:19.375177+01:00",
+        "available_at": "2026-11-28T23:54:17.485535+01:00",
         "coverage": {
           "covered": 0,
           "eligible": 309,
@@ -1736542,7 +1736542,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-11-28T23:48:24.440220+01:00",
+        "available_at": "2026-11-28T23:54:22.375359+01:00",
         "coverage": {
           "covered": 256,
           "eligible": 309,
