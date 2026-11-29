@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-11-29T17:46:49.154461+01:00",
+  "generated_at": "2026-11-29T23:52:23.257753+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "26",
@@ -111227,7 +111227,7 @@
   },
   "content_audit": {
     "window": "continuo",
-    "checked_at": "2026-11-29T17:46:52.473829+01:00",
+    "checked_at": "2026-11-29T23:52:46.911925+01:00",
     "matches_today": 8,
     "complete": 0,
     "incomplete": [
@@ -111256,6 +111256,7 @@
         "id": "football_data_uk-46514815",
         "partido": "Mallorca - Castellon",
         "missing": [
+          "clima",
           "bajas",
           "once_probable",
           "once_oficial"
@@ -111292,13 +111293,16 @@
         "id": "football_data_uk-1183034115",
         "partido": "Almeria - Sp Gijon",
         "missing": [
-          "once_probable"
+          "once_probable",
+          "once_oficial"
         ]
       },
       {
         "id": "football_data-564764",
         "partido": "Real Sociedad de Fútbol - Sevilla FC",
         "missing": [
+          "once_probable",
+          "once_oficial",
           "cuotas"
         ]
       }
@@ -111331,21 +111335,19 @@
         "ok": 8
       },
       "weather": {
-        "stale": 1,
+        "stale": 2,
         "missing": 1,
-        "ok": 6
+        "ok": 5
       },
       "absences": {
         "missing": 4,
         "ok": 4
       },
       "lineup_probable": {
-        "estimated": 7,
-        "scheduled": 1
+        "estimated": 8
       },
       "lineup_official": {
-        "missing": 6,
-        "scheduled": 2
+        "missing": 8
       },
       "odds": {
         "ok": 4,
@@ -1292371,11 +1292373,11 @@
             "detail": "not_found"
           },
           "weather": {
-            "state": "ok",
+            "state": "stale",
             "required": true,
             "checked_at": "2026-11-29T09:56:31.814862+01:00",
             "source": "Open-Meteo",
-            "detail": "previsión disponible",
+            "detail": "fecha de fuente fuera de la ventana de frescura",
             "freshness_known": true,
             "ttl_hours": 12
           },
@@ -1292409,23 +1292411,25 @@
           }
         },
         "missing_required": [
+          "weather",
           "absences",
           "lineup_probable",
           "lineup_official"
         ]
       },
       "match_quality": {
-        "score": 56.8,
+        "score": 46.8,
         "tier": "insufficient",
-        "verified": 0.568,
+        "verified": 0.468,
         "required_missing": [
+          "weather",
           "absences",
           "lineup_probable",
           "lineup_official"
         ],
         "components": {
           "fixture": 100.0,
-          "weather": 100.0,
+          "weather": 0.0,
           "absences": 0.0,
           "lineup_probable": 45.0,
           "lineup_official": 0.0,
@@ -1310326,9 +1310330,9 @@
             "ttl_hours": 24
           },
           "lineup_official": {
-            "state": "scheduled",
-            "required": false,
-            "detail": "ventana T−60/T−30"
+            "state": "missing",
+            "required": true,
+            "detail": "sin comprobación oficial"
           },
           "odds": {
             "state": "ok",
@@ -1310339,7 +1310343,8 @@
           }
         },
         "missing_required": [
-          "lineup_probable"
+          "lineup_probable",
+          "lineup_official"
         ]
       },
       "match_quality": {
@@ -1310347,7 +1310352,8 @@
         "tier": "limited",
         "verified": 0.718,
         "required_missing": [
-          "lineup_probable"
+          "lineup_probable",
+          "lineup_official"
         ],
         "components": {
           "fixture": 100.0,
@@ -1313440,7 +1313446,9 @@
         "absences_checked_at": "2026-11-29T17:20:28.741979+01:00",
         "absences_check_result": "fixture_not_found",
         "player_props_checked_at": "2026-11-29T17:46:03.742847+01:00",
-        "player_props_check_result": "complete_hybrid"
+        "player_props_check_result": "complete_hybrid",
+        "fixture_checked_at": "2026-11-29T23:52:04.533626+01:00",
+        "fixture_check_result": "not_found"
       },
       "current_squads": {
         "season_context": 2026,
@@ -1313858,9 +1313866,9 @@
           "fixture": {
             "state": "ok",
             "required": true,
-            "checked_at": "2026-11-29T17:46:25.123626+01:00",
+            "checked_at": "2026-11-29T23:52:04.533626+01:00",
             "source": "football_data",
-            "detail": "calendario cargado"
+            "detail": "not_found"
           },
           "weather": {
             "state": "ok",
@@ -1313881,18 +1313889,18 @@
             "ttl_hours": 12
           },
           "lineup_probable": {
-            "state": "scheduled",
-            "required": false,
+            "state": "estimated",
+            "required": true,
             "checked_at": "2026-11-29T17:46:25.123626+01:00",
             "source": "Último XI oficial",
-            "detail": "ventana T−3h",
+            "detail": "solo estimación",
             "freshness_known": true,
             "ttl_hours": 24
           },
           "lineup_official": {
-            "state": "scheduled",
-            "required": false,
-            "detail": "ventana T−60/T−30"
+            "state": "missing",
+            "required": true,
+            "detail": "sin comprobación oficial"
           },
           "odds": {
             "state": "missing",
@@ -1313903,21 +1313911,25 @@
           }
         },
         "missing_required": [
+          "lineup_probable",
+          "lineup_official",
           "odds"
         ]
       },
       "match_quality": {
-        "score": 50.0,
+        "score": 56.8,
         "tier": "insufficient",
-        "verified": 0.5,
+        "verified": 0.568,
         "required_missing": [
+          "lineup_probable",
+          "lineup_official",
           "odds"
         ],
         "components": {
           "fixture": 100.0,
           "weather": 100.0,
           "absences": 100.0,
-          "lineup_probable": 0.0,
+          "lineup_probable": 45.0,
           "lineup_official": 0.0,
           "odds": 0.0,
           "players": 50.0
@@ -1317757,6 +1317769,10 @@
         "season_context": 2026,
         "local": null,
         "visitante": null
+      },
+      "operational_checks": {
+        "absences_checked_at": "2026-11-29T23:52:23.257753+01:00",
+        "absences_check_result": "fixture_not_found"
       }
     },
     {
@@ -1320414,6 +1320430,10 @@
             }
           ]
         }
+      },
+      "operational_checks": {
+        "absences_checked_at": "2026-11-29T23:52:23.257753+01:00",
+        "absences_check_result": "fixture_not_found"
       }
     },
     {
@@ -1342783,7 +1342803,7 @@
       "finished": false,
       "source": "football_data",
       "engine": "ensemble",
-      "updatedAt": "2026-11-29T17:16:19.260027+01:00",
+      "updatedAt": "2026-11-29T23:52:17.759341+01:00",
       "players": "pendiente_fuente_de_pago",
       "odds": "pendiente_odds_api",
       "h2h": [
@@ -1343979,56 +1343999,56 @@
       },
       "alineacion": {
         "local": [
-          "Jan Oblak",
-          "Marcos Llorente",
-          "Dávid Hancko",
-          "Alejandro Grimaldo",
-          "Christian Romero",
-          "Koke",
-          "Thomas Lemar",
-          "Morten Hjulmand",
-          "Alexander Sørloth",
-          "Ademola Lookman",
-          "Julián Álvarez"
+          "J. Oblak",
+          "M. Llorente",
+          "M. Pubill",
+          "D. Hancko",
+          "A. Grimaldo",
+          "G. Simeone",
+          "P. Barrios",
+          "M. Hjulmand",
+          "A. Lookman",
+          "Lee Kang-In",
+          "A. Baena"
         ],
         "visitante": [
-          "Álvaro Vallés Rosa",
-          "Diego Llorente",
-          "Héctor Bellerín",
-          "Júnior Firpo",
-          "Bartra",
+          "A. Valles",
+          "H. Bellerin",
+          "M. Bartra",
+          "Natan",
+          "F. Garcia",
+          "F. Bernal",
+          "M. Roca",
+          "Antony",
           "Isco",
-          "Giovani Lo Celso",
-          "Marc Roca",
-          "Cucho Hernández",
-          "Aitor Ruibal",
-          "Antony"
+          "R. Riquelme",
+          "T. Parrott"
         ],
         "posiciones_local": [
           "POR",
-          "LI",
-          "DFC",
-          "DFC",
           "LD",
-          "MC",
+          "DFC",
+          "DFC",
+          "LI",
+          "MD",
           "MCD",
-          "MC",
-          "EI",
+          "MCD",
+          "MI",
           "DC",
-          "ED"
+          "DC"
         ],
         "posiciones_visitante": [
           "POR",
-          "LI",
-          "DFC",
-          "DFC",
           "LD",
-          "MC",
+          "DFC",
+          "DFC",
+          "LI",
           "MCD",
-          "MC",
+          "MCD",
+          "ED",
+          "MP",
           "EI",
-          "DC",
-          "ED"
+          "DC"
         ],
         "formacion_local": "4-3-3",
         "formacion_visitante": "4-3-3",
@@ -1344042,8 +1344062,8 @@
         "best_props": [],
         "numeric_props_source": "pending_real_data",
         "status": "estimado",
-        "provider": "Motor estadístico local",
-        "model": "squad-only-v3",
+        "provider": "Último XI oficial",
+        "model": "continuidad-oficial-v1",
         "quality": {
           "complete": true,
           "lineup_players": 22,
@@ -1344052,13 +1344072,32 @@
           "score": 0.72,
           "provisional": true,
           "numeric_props_source": "pending_real_data",
-          "real_player_props": 0
+          "real_player_props": 0,
+          "official": false,
+          "baseline_from_official_history": true
         },
-        "generated_at": "2026-08-31T08:21:28.703587+00:00",
-        "ts": "2026-08-31T08:21:28.703587+00:00",
-        "fuente": "Motor estadístico local",
+        "generated_at": "2026-11-29T23:52:17.759341+01:00",
+        "ts": "2026-11-29T23:52:17.759341+01:00",
+        "fuente": "Último XI oficial disponible de cada equipo · pendiente de probable actualizado",
         "input_fingerprint": "ff0c8fb0b459b091",
-        "cache_status": "recuperado_de_cache"
+        "cache_status": "recuperado_de_cache",
+        "phase": "rolling_baseline",
+        "lineup_kind": "last_official_baseline",
+        "source_quality": "official_history_baseline",
+        "display_warning": "Base provisional: último XI oficial disponible; se sustituirá automáticamente cuando aparezca un probable fiable o el XI oficial.",
+        "position_source": "official_history",
+        "baseline_sources": {
+          "local": {
+            "kickoff": "2026-08-29T21:30:00+02:00",
+            "source": "último XI oficial"
+          },
+          "visitante": {
+            "kickoff": "2026-08-29T17:00:00+02:00",
+            "source": "último XI oficial"
+          }
+        },
+        "baseline_policy": "official_current > media_grounded > hybrid > last_official",
+        "source_updated_at": "2026-11-29T23:52:17.759341+01:00"
       },
       "venue_meta": {
         "name": "Riyadh Air Metropolitano",
@@ -1344987,10 +1345026,10 @@
         "fixture": {
           "source": "football_data",
           "source_id": "564771",
-          "available_at": "2026-11-29T16:16:19.260027+00:00",
+          "available_at": "2026-11-29T22:52:17.759341+00:00",
           "phase": "prematch",
           "quality": "observed",
-          "observed_at": "2026-11-29T16:16:19.260027+00:00"
+          "observed_at": "2026-11-29T22:52:17.759341+00:00"
         }
       },
       "source_refs": {
@@ -1733220,7 +1733259,7 @@
       "daily_remaining": 99,
       "minute_limit": 10,
       "minute_remaining": 9,
-      "checked_at": "2026-11-29T16:45:44.615182+00:00",
+      "checked_at": "2026-11-29T22:52:08.694917+00:00",
       "policy": "polling prepartido prioritario + backoff por cuota restante"
     },
     "the_odds_api": {
@@ -1733257,7 +1733296,7 @@
       "predictions": 639,
       "previews": 648,
       "lineups": 640,
-      "upcoming_content_required": 300,
+      "upcoming_content_required": 296,
       "blank_matches": 0,
       "empty_lineups_upcoming": 0,
       "leagues": [
@@ -1733296,14 +1733335,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-11-29T17:46:49.154461+01:00",
+    "generated_at": "2026-11-29T23:52:23.257753+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 307,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-11-29T17:46:49.154461+01:00",
+        "available_at": "2026-11-29T23:52:23.257753+01:00",
         "coverage": {
           "covered": 307,
           "eligible": 307,
@@ -1733325,7 +1733364,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-11-29T17:46:49.154461+01:00",
+        "available_at": "2026-11-29T23:52:23.257753+01:00",
         "coverage": {
           "covered": 307,
           "eligible": 307,
@@ -1733346,7 +1733385,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-11-29T17:46:49.154461+01:00",
+        "available_at": "2026-11-29T23:52:23.257753+01:00",
         "coverage": {
           "covered": 254,
           "eligible": 307,
@@ -1733451,7 +1733490,7 @@
       {
         "feature": "lineups_absences_minutes",
         "source": "API-Football oficial + medios recientes + continuidad histórica + snapshots pre-match",
-        "available_at": "2026-11-29T17:46:25.123626+01:00",
+        "available_at": "2026-11-29T23:52:17.759341+01:00",
         "coverage": {
           "covered": 307,
           "eligible": 307,
@@ -1733472,7 +1733511,7 @@
       {
         "feature": "player_props",
         "source": "API-Football /players + XI probable/oficial; estimación trazable solo para huecos sin muestra",
-        "available_at": "2026-11-29T17:46:25.123626+01:00",
+        "available_at": "2026-11-29T23:52:17.759341+01:00",
         "coverage": {
           "covered": 4,
           "eligible": 307,
@@ -1733492,7 +1733531,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-11-29T17:46:49.154461+01:00",
+        "available_at": "2026-11-29T23:52:23.257753+01:00",
         "coverage": {
           "covered": 254,
           "eligible": 307,
