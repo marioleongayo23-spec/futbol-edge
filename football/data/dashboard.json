@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-11-30T21:32:49.030220+01:00",
+  "generated_at": "2026-12-01T10:33:43.287269+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "26",
@@ -120638,32 +120638,11 @@
   },
   "content_audit": {
     "window": "continuo",
-    "checked_at": "2026-11-30T21:18:58.726240+01:00",
-    "matches_today": 2,
+    "checked_at": "2026-12-01T10:33:54.485017+01:00",
+    "matches_today": 0,
     "complete": 0,
-    "incomplete": [
-      {
-        "id": "football_data_uk-956806926",
-        "partido": "Oviedo - Celta B",
-        "missing": [
-          "clima",
-          "bajas",
-          "once_probable",
-          "once_oficial"
-        ]
-      },
-      {
-        "id": "football_data-564763",
-        "partido": "RCD Espanyol de Barcelona - Getafe CF",
-        "missing": [
-          "bajas",
-          "once_probable",
-          "once_oficial",
-          "cuotas"
-        ]
-      }
-    ],
-    "status": "warning",
+    "incomplete": [],
+    "status": "ok",
     "selective_retries": 0,
     "prefinal_lineup_updates": {
       "candidates": 0,
@@ -120684,28 +120663,7 @@
     "extended_market_updates": 0,
     "archived_weather_updates": 6,
     "state_simulations": 294,
-    "coverage_summary": {
-      "fixture": {
-        "ok": 2
-      },
-      "weather": {
-        "missing": 1,
-        "ok": 1
-      },
-      "absences": {
-        "missing": 2
-      },
-      "lineup_probable": {
-        "estimated": 2
-      },
-      "lineup_official": {
-        "missing": 2
-      },
-      "odds": {
-        "ok": 1,
-        "missing": 1
-      }
-    }
+    "coverage_summary": {}
   },
   "postmatch_stats_updates": 0,
   "ai_usage": {
@@ -1320519,7 +1320477,7 @@
       "finished": false,
       "source": "football_data",
       "engine": "ensemble",
-      "updatedAt": "2026-11-30T21:14:57.175896+01:00",
+      "updatedAt": "2026-12-01T10:33:38.768970+01:00",
       "players": "pendiente_fuente_de_pago",
       "odds": "pendiente_odds_api",
       "h2h": [
@@ -1321723,15 +1321681,15 @@
         "local": [
           "Álex Remiro",
           "Jon Aramburu",
-          "Luken Beitia",
-          "Jon Martin",
+          "Jon Martín",
           "Sergio Gómez",
           "Yangel Herrera",
           "Beñat Turrientes",
           "Takefusa Kubo",
           "Luka Sučić",
-          "Job Ochieng",
-          "Mikel Oyarzabal"
+          "Ochieng",
+          "Mikel Oyarzabal",
+          "Aihen Muñoz"
         ],
         "visitante": [
           "T. Courtois",
@@ -1321748,16 +1321706,16 @@
         ],
         "posiciones_local": [
           "POR",
-          "LD",
-          "DFC",
-          "DFC",
           "LI",
+          "DFC",
+          "DFC",
+          "MC",
           "MCD",
-          "MCD",
-          "ED",
-          "MP",
           "EI",
-          "DC"
+          "MC",
+          "DC",
+          "ED",
+          "LD"
         ],
         "posiciones_visitante": [
           "POR",
@@ -1321798,15 +1321756,15 @@
           "official": false,
           "baseline_from_official_history": true
         },
-        "generated_at": "2026-11-25T19:01:51.173892+01:00",
-        "ts": "2026-11-25T19:01:51.173892+01:00",
+        "generated_at": "2026-12-01T10:33:38.768970+01:00",
+        "ts": "2026-12-01T10:33:38.768970+01:00",
         "fuente": "Último XI oficial disponible de cada equipo · pendiente de probable actualizado",
         "input_fingerprint": "67eecdb0cff2ab22",
         "cache_status": "recuperado_de_cache",
         "phase": "rolling_baseline",
-        "lineup_kind": "last_official_baseline",
-        "source_quality": "official_history_baseline",
-        "display_warning": "Base provisional: último XI oficial disponible; se sustituirá automáticamente cuando aparezca un probable fiable o el XI oficial.",
+        "lineup_kind": "roster_reconstructed",
+        "source_quality": "roster_grounded",
+        "display_warning": "XI probable reconstruido con la plantilla vigente: se sustituyeron jugadores que ya no constan en el club por titulares probables de la plantilla actual.",
         "position_source": "official_history",
         "baseline_sources": {
           "local": {
@@ -1321819,7 +1321777,13 @@
           }
         },
         "baseline_policy": "official_current > media_grounded > hybrid > last_official",
-        "source_updated_at": "2026-11-25T19:01:51.173892+01:00"
+        "source_updated_at": "2026-12-01T10:33:38.768970+01:00",
+        "current_squad_validated_at": "2026-12-01T10:33:43.287269+01:00",
+        "current_squad_conflicts": {
+          "local": [
+            "Luken Beitia"
+          ]
+        }
       },
       "venue_meta": {
         "name": "Reale Arena",
@@ -1322748,14 +1322712,395 @@
         "fixture": {
           "source": "football_data",
           "source_id": "564855",
-          "available_at": "2026-11-30T20:14:57.175896+00:00",
+          "available_at": "2026-12-01T09:33:38.768970+00:00",
           "phase": "prematch",
           "quality": "observed",
-          "observed_at": "2026-11-30T20:14:57.175896+00:00"
+          "observed_at": "2026-12-01T09:33:38.768970+00:00"
         }
       },
       "source_refs": {
         "football_data": "564855"
+      },
+      "current_squads": {
+        "season_context": 2026,
+        "local": {
+          "team": "Real Sociedad de Fútbol",
+          "source": "cache current squad",
+          "checked_at": "2026-11-30T21:09:41.201208+01:00",
+          "players": [
+            {
+              "name": "Mikel Oyarzabal",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Carlos Soler",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Sergio Gómez",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Aihen Muñoz",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ander Barrenetxea",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Yangel Herrera",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Takefusa Kubo",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Arsen Zakharyan",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Beñat Turrientes",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jon Aramburu",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jon Martín",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Álex Remiro",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Unai Marrero",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Álvaro Odriozola",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Igor Zubeldía",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jon Pacheco",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Luka Sučić",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pablo Marin",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jon Gorrotxategi",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Gonçalo Guedes",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Orri Steinn Óskarsson",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ochieng",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Mamadou Sarr",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Héctor Fort",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        },
+        "visitante": {
+          "team": "Real Madrid CF",
+          "source": "cache current squad",
+          "checked_at": "2026-11-30T21:09:41.201208+01:00",
+          "players": [
+            {
+              "name": "Thibaut Courtois",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Andriy Lunin",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Éder Militão",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Antonio Rüdiger",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Denzel Dumfries",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Trent Alexander-Arnold",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ferland Mendy",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ibrahima Konaté",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Cucurella",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Álvaro Carreras",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Dean Huijsen",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Raúl",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Federico Valverde",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Bernardo Silva",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Aurélien Tchouameni",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Eduardo Camavinga",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jude Bellingham",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Arda Guler",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Thiago Pitarch",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Rodrygo",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Vinicius Junior",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Kylian Mbappé",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Brahim Diaz",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Endrick",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Carlos Espí",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Yan Diomandé",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jorge Cestero",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ilya Voloshyn",
+              "position": "",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        }
       }
     },
     {
@@ -1323987,13 +1324332,13 @@
           "João Cancelo",
           "Andreas Christensen",
           "Jules Koundé",
-          "Ronald Araújo",
           "Rodri",
           "Frenkie de Jong",
           "Dani Olmo",
           "Anthony Gordon",
-          "Ferrán Torres",
-          "Raphinha"
+          "Raphinha",
+          "Eric García",
+          "Gabriel Jesus"
         ],
         "visitante": [
           "Jan Oblak",
@@ -1324002,23 +1324347,23 @@
           "Alejandro Grimaldo",
           "Christian Romero",
           "Koke",
-          "Thomas Lemar",
           "Morten Hjulmand",
           "Alexander Sørloth",
           "Ademola Lookman",
-          "Julián Álvarez"
+          "Julián Álvarez",
+          "Robin Le Normand"
         ],
         "posiciones_local": [
           "POR",
           "LI",
           "DFC",
           "DFC",
-          "LD",
           "MC",
           "MCD",
           "MC",
           "EI",
           "DC",
+          "LD",
           "ED"
         ],
         "posiciones_visitante": [
@@ -1324029,13 +1324374,13 @@
           "LD",
           "MC",
           "MCD",
-          "MC",
           "EI",
           "DC",
-          "ED"
+          "ED",
+          "LD"
         ],
         "formacion_local": "4-3-3",
-        "formacion_visitante": "4-3-3",
+        "formacion_visitante": "5-2-3",
         "positions_inferred": true,
         "bajas_local": [],
         "bajas_visitante": [],
@@ -1324062,7 +1324407,20 @@
         "ts": "2026-08-31T08:21:28.703587+00:00",
         "fuente": "Motor estadístico local",
         "input_fingerprint": "cde6ede720710846",
-        "cache_status": "recuperado_de_cache"
+        "cache_status": "recuperado_de_cache",
+        "source_quality": "roster_grounded",
+        "lineup_kind": "roster_reconstructed",
+        "current_squad_validated_at": "2026-12-01T10:33:20.745960+01:00",
+        "current_squad_conflicts": {
+          "local": [
+            "Ronald Araújo",
+            "Ferrán Torres"
+          ],
+          "visitante": [
+            "Thomas Lemar"
+          ]
+        },
+        "display_warning": "XI probable reconstruido con la plantilla vigente: se sustituyeron jugadores que ya no constan en el club por titulares probables de la plantilla actual."
       },
       "venue_meta": {
         "name": "Spotify Camp Nou",
@@ -1324999,6 +1325357,422 @@
       },
       "source_refs": {
         "football_data": "564857"
+      },
+      "current_squads": {
+        "season_context": 2026,
+        "local": {
+          "team": "FC Barcelona",
+          "source": "cache current squad",
+          "checked_at": "2026-11-30T21:09:41.201208+01:00",
+          "players": [
+            {
+              "name": "Wojciech Szczęsny",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Dominik Livaković",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Joan García",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "João Cancelo",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Andreas Christensen",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jules Koundé",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Eric García",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Álex Balde",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pau Cubarsí",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Gerard Martín",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Xavi Espart",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Rodri",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Frenkie de Jong",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Dani Olmo",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pedri",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pablo Gavira",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Fermín López",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Marc Bernal",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Brian Fariñas",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Gabriel Jesus",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Anthony Gordon",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Raphinha",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Karim Adeyemi",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Roony Bardghji",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Lamine Yamal",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Hamza Abdelkarim",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jesse Bisiwu",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Iker Rodríguez",
+              "position": "",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Álex Campos",
+              "position": "",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Orian Goren",
+              "position": "",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ebrima Tunkara",
+              "position": "",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Òscar Gistau",
+              "position": "",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        },
+        "visitante": {
+          "team": "Club Atlético de Madrid",
+          "source": "cache current squad",
+          "checked_at": "2026-11-30T21:09:41.201208+01:00",
+          "players": [
+            {
+              "name": "Dávid Hancko",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jan Oblak",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Koke",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Marcos Llorente",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ademola Lookman",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Robin Le Normand",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Giuliano Simeone",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Carlos Martin",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Morten Hjulmand",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Rodrigo Mendoza",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jorge Domínguez",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Arnau Ortiz",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Juan Musso",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alejandro Grimaldo",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Christian Romero",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Marc Pubill",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Daniel Martínez",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Johnny",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Obed Vargas",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Kang-in Lee",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alexander Sørloth",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Julián Álvarez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alejandro Baena",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Salvi Esquivel",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jonathan David",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        }
       }
     },
     {
@@ -1739247,18 +1740021,18 @@
       "policy": "TTL dinámico por kickoff y créditos restantes"
     },
     "current_squads": {
-      "checked_at": "2026-11-30T21:18:28.874726+01:00",
+      "checked_at": "2026-12-01T10:33:43.287269+01:00",
       "season_context": 2026,
       "scope": "LaLiga+Segunda completas; Champions/próximos por fallback",
       "roster_ttl_hours": 24,
-      "target_matches": 1,
+      "target_matches": 2,
       "football_data_leagues_refreshed": [],
       "teams_fetched": 0,
       "api_fallback_teams_fetched": 0,
       "stale_players_purged": 0,
       "players_added": 0,
       "players_metadata_updated": 0,
-      "lineup_conflicts": 0,
+      "lineup_conflicts": 1,
       "api_quota_remaining_before": 99,
       "api_quota_reserve": 30
     }
@@ -1739273,7 +1740047,7 @@
       "predictions": 639,
       "previews": 648,
       "lineups": 640,
-      "upcoming_content_required": 294,
+      "upcoming_content_required": 293,
       "blank_matches": 0,
       "empty_lineups_upcoming": 0,
       "leagues": [
@@ -1739312,14 +1740086,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-11-30T21:32:49.030220+01:00",
+    "generated_at": "2026-12-01T10:33:43.287269+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 294,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-11-30T21:32:49.030220+01:00",
+        "available_at": "2026-12-01T10:33:43.287269+01:00",
         "coverage": {
           "covered": 294,
           "eligible": 294,
@@ -1739341,7 +1740115,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-11-30T21:32:49.030220+01:00",
+        "available_at": "2026-12-01T10:33:43.287269+01:00",
         "coverage": {
           "covered": 294,
           "eligible": 294,
@@ -1739362,7 +1740136,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-11-30T21:32:49.030220+01:00",
+        "available_at": "2026-12-01T10:33:43.287269+01:00",
         "coverage": {
           "covered": 241,
           "eligible": 294,
@@ -1739467,7 +1740241,7 @@
       {
         "feature": "lineups_absences_minutes",
         "source": "API-Football oficial + medios recientes + continuidad histórica + snapshots pre-match",
-        "available_at": "2026-11-30T21:09:53.758029+01:00",
+        "available_at": "2026-12-01T10:33:38.768970+01:00",
         "coverage": {
           "covered": 294,
           "eligible": 294,
@@ -1739488,7 +1740262,7 @@
       {
         "feature": "player_props",
         "source": "API-Football /players + XI probable/oficial; estimación trazable solo para huecos sin muestra",
-        "available_at": "2026-11-30T21:09:53.758029+01:00",
+        "available_at": "2026-12-01T10:33:38.768970+01:00",
         "coverage": {
           "covered": 0,
           "eligible": 294,
@@ -1739508,7 +1740282,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-11-30T21:32:49.030220+01:00",
+        "available_at": "2026-12-01T10:33:43.287269+01:00",
         "coverage": {
           "covered": 241,
           "eligible": 294,
