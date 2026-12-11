@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-10T16:31:41.896619+01:00",
+  "generated_at": "2026-12-11T05:21:11.676488+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "29",
@@ -126751,11 +126751,19 @@
   },
   "content_audit": {
     "window": "continuo",
-    "checked_at": "2026-12-10T16:31:48.827457+01:00",
-    "matches_today": 0,
+    "checked_at": "2026-12-11T05:21:17.194333+01:00",
+    "matches_today": 1,
     "complete": 0,
-    "incomplete": [],
-    "status": "ok",
+    "incomplete": [
+      {
+        "id": "football_data-564783",
+        "partido": "Elche CF - Sevilla FC",
+        "missing": [
+          "cuotas"
+        ]
+      }
+    ],
+    "status": "warning",
     "selective_retries": 0,
     "prefinal_lineup_updates": {
       "candidates": 0,
@@ -126776,7 +126784,26 @@
     "extended_market_updates": 1,
     "archived_weather_updates": 1,
     "state_simulations": 264,
-    "coverage_summary": {}
+    "coverage_summary": {
+      "fixture": {
+        "ok": 1
+      },
+      "weather": {
+        "scheduled": 1
+      },
+      "absences": {
+        "ok": 1
+      },
+      "lineup_probable": {
+        "scheduled": 1
+      },
+      "lineup_official": {
+        "scheduled": 1
+      },
+      "odds": {
+        "missing": 1
+      }
+    }
   },
   "postmatch_stats_updates": 0,
   "ai_usage": {
@@ -1468259,97 +1468286,863 @@
         "local": [
           "Matías Dituro",
           "Pedro Bigas",
+          "Marc Aguado",
+          "Josán Fernández",
+          "Yago Santiago",
           "Bambo Diaby",
           "Víctor Chust",
+          "Buba",
           "Gonzalo Villar",
-          "Marc Aguado",
           "Martim Neto",
-          "Grady Diangana",
-          "Ezequiel Ponce",
-          "Josán Fernández",
-          "Kevin Lomónaco"
+          "Fernando Niño"
         ],
         "visitante": [
+          "Jose Angel Carmona",
+          "Kike Salas",
+          "Chidera Ejuke",
+          "Isaac",
           "Odisseas Vlachodimos",
+          "Juan Iglesias",
           "Gabriel Suazo",
-          "Fábio Cardoso",
-          "Marcão",
+          "Arouna Sangante",
           "Jon Guridi",
           "Lucien Agoume",
-          "Ruben Vargas",
-          "Alfonso González",
-          "Chidera Ejuke",
-          "Juan Iglesias",
-          "Youssouf Fofana"
+          "Manu Bueno"
         ],
         "posiciones_local": [
           "POR",
           "LI",
-          "DFC",
-          "DFC",
-          "MC",
-          "MCD",
           "MC",
           "EI",
           "DC",
-          "ED",
-          "LD"
+          "DFC",
+          "DFC",
+          "LD",
+          "MCD",
+          "MC",
+          "ED"
         ],
         "posiciones_visitante": [
-          "POR",
           "LI",
           "DFC",
-          "DFC",
-          "MC",
-          "MCD",
           "EI",
           "DC",
-          "ED",
+          "POR",
+          "DFC",
           "LD",
+          "LD",
+          "MC",
+          "MCD",
           "MC"
         ],
         "formacion_local": "4-3-3",
-        "formacion_visitante": "4-3-3",
+        "formacion_visitante": "5-3-2",
         "positions_inferred": true,
         "bajas_local": [],
         "bajas_visitante": [],
-        "clave_local": [],
-        "clave_visitante": [],
+        "clave_local": [
+          {
+            "jugador": "Matías Dituro",
+            "position": "POR",
+            "g": 0.0,
+            "a": 0.0,
+            "r": 0.02,
+            "rp": 0.01,
+            "fc": 0.26,
+            "fr": 0.13,
+            "t": 0.02,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Álvaro Núñez",
+            "position": "LD",
+            "g": 0.04,
+            "a": 0.12,
+            "r": 0.67,
+            "rp": 0.19,
+            "fc": 1.23,
+            "fr": 1.05,
+            "t": 0.2,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "David Affengruber",
+            "position": "DFC",
+            "g": 0.05,
+            "a": 0.02,
+            "r": 0.57,
+            "rp": 0.15,
+            "fc": 1.45,
+            "fr": 0.68,
+            "t": 0.27,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Pedro Bigas",
+            "position": "DFC",
+            "g": 0.05,
+            "a": 0.02,
+            "r": 0.57,
+            "rp": 0.15,
+            "fc": 1.45,
+            "fr": 0.68,
+            "t": 0.27,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "José Salinas",
+            "position": "LI",
+            "g": 0.04,
+            "a": 0.12,
+            "r": 0.67,
+            "rp": 0.19,
+            "fc": 1.23,
+            "fr": 1.05,
+            "t": 0.2,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Marc Aguado",
+            "position": "MCD",
+            "g": 0.08,
+            "a": 0.09,
+            "r": 0.89,
+            "rp": 0.27,
+            "fc": 1.59,
+            "fr": 1.26,
+            "t": 0.26,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Aleix Febas",
+            "position": "MC",
+            "g": 0.12,
+            "a": 0.14,
+            "r": 1.24,
+            "rp": 0.4,
+            "fc": 1.27,
+            "fr": 1.54,
+            "t": 0.18,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Nicolás Castro",
+            "position": "MC",
+            "g": 0.12,
+            "a": 0.14,
+            "r": 1.24,
+            "rp": 0.4,
+            "fc": 1.27,
+            "fr": 1.54,
+            "t": 0.18,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Josan",
+            "position": "ED",
+            "g": 0.32,
+            "a": 0.18,
+            "r": 2.4,
+            "rp": 0.96,
+            "fc": 0.72,
+            "fr": 2.11,
+            "t": 0.09,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Yago Santiago",
+            "position": "EI",
+            "g": 0.32,
+            "a": 0.18,
+            "r": 2.4,
+            "rp": 0.96,
+            "fc": 0.72,
+            "fr": 2.11,
+            "t": 0.09,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          },
+          {
+            "jugador": "Mourad",
+            "position": "DC",
+            "g": 0.45,
+            "a": 0.13,
+            "r": 2.93,
+            "rp": 1.22,
+            "fc": 1.05,
+            "fr": 1.78,
+            "t": 0.11,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.59,
+              "a": 1.14,
+              "r": 13.6,
+              "rp": 4.9,
+              "fc": 12.24,
+              "fr": 13.93,
+              "t": 1.87
+            }
+          }
+        ],
+        "clave_visitante": [
+          {
+            "jugador": "Ørjan Nyland",
+            "position": "POR",
+            "g": 0.0,
+            "a": 0.0,
+            "r": 0.01,
+            "rp": 0.01,
+            "fc": 0.31,
+            "fr": 0.11,
+            "t": 0.03,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "José Ángel Carmona",
+            "position": "LD",
+            "g": 0.03,
+            "a": 0.09,
+            "r": 0.5,
+            "rp": 0.14,
+            "fc": 1.46,
+            "fr": 0.89,
+            "t": 0.27,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Loïc Badé",
+            "position": "DFC",
+            "g": 0.04,
+            "a": 0.01,
+            "r": 0.42,
+            "rp": 0.11,
+            "fc": 1.71,
+            "fr": 0.58,
+            "t": 0.36,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Kike Salas",
+            "position": "DFC",
+            "g": 0.04,
+            "a": 0.01,
+            "r": 0.42,
+            "rp": 0.11,
+            "fc": 1.71,
+            "fr": 0.58,
+            "t": 0.36,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Adrià Pedrosa",
+            "position": "LI",
+            "g": 0.03,
+            "a": 0.09,
+            "r": 0.5,
+            "rp": 0.14,
+            "fc": 1.46,
+            "fr": 0.89,
+            "t": 0.27,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Nemanja Gudelj",
+            "position": "MCD",
+            "g": 0.06,
+            "a": 0.07,
+            "r": 0.66,
+            "rp": 0.19,
+            "fc": 1.88,
+            "fr": 1.07,
+            "t": 0.35,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Albert Sambi Lokonga",
+            "position": "MC",
+            "g": 0.09,
+            "a": 0.1,
+            "r": 0.92,
+            "rp": 0.29,
+            "fc": 1.51,
+            "fr": 1.31,
+            "t": 0.25,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Saúl Ñíguez",
+            "position": "MP",
+            "g": 0.19,
+            "a": 0.17,
+            "r": 1.52,
+            "rp": 0.56,
+            "fc": 0.94,
+            "fr": 1.72,
+            "t": 0.14,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Dodi Lukébakio",
+            "position": "ED",
+            "g": 0.23,
+            "a": 0.13,
+            "r": 1.78,
+            "rp": 0.7,
+            "fc": 0.86,
+            "fr": 1.79,
+            "t": 0.12,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Chidera Ejuke",
+            "position": "EI",
+            "g": 0.23,
+            "a": 0.13,
+            "r": 1.78,
+            "rp": 0.7,
+            "fc": 0.86,
+            "fr": 1.79,
+            "t": 0.12,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          },
+          {
+            "jugador": "Isaac Romero",
+            "position": "DC",
+            "g": 0.32,
+            "a": 0.11,
+            "r": 2.19,
+            "rp": 0.85,
+            "fc": 1.23,
+            "fr": 1.51,
+            "t": 0.14,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.26,
+              "a": 0.91,
+              "r": 10.7,
+              "rp": 3.8,
+              "fc": 13.93,
+              "fr": 12.24,
+              "t": 2.41
+            }
+          }
+        ],
         "disponibilidad_local": [],
         "disponibilidad_visitante": [],
-        "best_props": [],
-        "numeric_props_source": "pending_real_data",
+        "best_props": [
+          {
+            "jugador": "Mourad",
+            "lado": "local",
+            "score": 5.11,
+            "motivo": "82 min · 2.9 remates · 1.2 a puerta",
+            "tipo": "ventaja_estadistica_sin_cuota"
+          },
+          {
+            "jugador": "Josan",
+            "lado": "local",
+            "score": 4.14,
+            "motivo": "82 min · 2.4 remates · 1.0 a puerta",
+            "tipo": "ventaja_estadistica_sin_cuota"
+          },
+          {
+            "jugador": "Yago Santiago",
+            "lado": "local",
+            "score": 4.14,
+            "motivo": "82 min · 2.4 remates · 1.0 a puerta",
+            "tipo": "ventaja_estadistica_sin_cuota"
+          }
+        ],
+        "numeric_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
         "status": "estimado",
-        "provider": "Motor estadístico local",
-        "model": "squad-only-v3",
+        "provider": "Gemini",
+        "model": "gemini-3.6-flash",
         "quality": {
           "complete": true,
           "lineup_players": 22,
-          "props_players": 0,
+          "props_players": 22,
           "positions_players": 22,
-          "score": 0.72,
-          "provisional": true,
+          "score": 1.0,
           "numeric_props_source": "pending_real_data",
-          "real_player_props": 0
+          "real_player_props": 0,
+          "predicted_player_props": 22,
+          "model_player_props": 22,
+          "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real"
         },
-        "generated_at": "2026-08-31T08:21:28.703587+00:00",
-        "ts": "2026-08-31T08:21:28.703587+00:00",
-        "fuente": "Motor estadístico local",
+        "generated_at": "2026-12-11T05:20:23.809319+01:00",
+        "ts": "2026-12-11T05:20:23.809319+01:00",
+        "fuente": "T-940m · medios recientes para ambos equipos + continuidad oficial + IA",
         "input_fingerprint": "5621911fe26f3275",
         "cache_status": "recuperado_de_cache",
         "source_quality": "roster_grounded",
         "lineup_kind": "roster_reconstructed",
-        "current_squad_validated_at": "2026-12-10T11:46:34.243599+01:00",
+        "current_squad_validated_at": "2026-12-11T05:20:59.760592+01:00",
         "current_squad_conflicts": {
           "local": [
-            "David Affengruber"
+            "Álvaro Núñez",
+            "David Affengruber",
+            "José Salinas",
+            "Aleix Febas",
+            "Nicolás Castro",
+            "Mourad"
           ],
           "visitante": [
-            "Federico Gattoni",
-            "Jordán"
+            "Ørjan Nyland",
+            "Loïc Badé",
+            "Adrià Pedrosa",
+            "Nemanja Gudelj",
+            "Albert Sambi Lokonga",
+            "Saúl Ñíguez",
+            "Dodi Lukébakio"
           ]
         },
-        "display_warning": "XI probable reconstruido con la plantilla vigente: se sustituyeron jugadores que ya no constan en el club por titulares probables de la plantilla actual."
+        "display_warning": "XI probable reconstruido con la plantilla vigente: se sustituyeron jugadores que ya no constan en el club por titulares probables de la plantilla actual.",
+        "critical_probable_checked_at": "2026-12-11T05:20:23.809319+01:00",
+        "critical_media_fingerprint": "40a44e8a7310db45",
+        "critical_media_fingerprint_previous": "40a44e8a7310db45",
+        "position_source": "model_unverified",
+        "position_history_supported": 0,
+        "position_history_overrides": 0,
+        "position_history_evidence": [],
+        "phase": "same_day_probable",
+        "media_sources": [
+          {
+            "source": "AS",
+            "title": "Alineación posible del Sevilla ante el Elche en LaLiga EA Sports - Diario AS",
+            "published_at": "2026-12-10T22:51:27+00:00",
+            "snippet": "Alineación posible del Sevilla ante el Elche en LaLiga EA Sports Diario AS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb01CeS1uZkJTZFY4akdRSGVjUThkdldjbF9RclVMQzVJMktHQ0dYcWRGeFBvSHBCRlpDY0hYQWxKZjBxdW9xNk1zYWIyM2psSElvdWtTam5fWW1mZjZXaElyNHBHajJBQVFxYU10bVlOc0ZZei10Qm1EMUs0bTJUY21ISGZtVjI3Y3lGdTd1V2tYSUY5dHhiN0w4bnA4d9IBsgFBVV95cUxOcnhtVVBlTnBacU1rTWVCN1BnVy1BTnN2NVU1TlRPcjd0Zko0c0tRX1k3MUF1YmdPNHd4OE52SVdGQ05BZHRQeGlvOTNBRk5KYXM4YUxBdHhCLTZTRkFQNWdDSElpZEpRWjh2UG9ObDljYnRxel9OaFN5MlRkMmtzUWpzUGt3MEdqd3hYY1Ewb2RBdGY3Z1UyeFN5QzZEZXFiTjJLOXg3WUhGSHFSbnhnczJR?oc=5",
+            "role": "probable_lineup_evidence",
+            "covered_sides": [
+              "local",
+              "visitante"
+            ],
+            "evidence_level": "trusted_media_recent",
+            "evidence_rank": 2,
+            "search_query": "elche sevilla (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")",
+            "resolved_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb01CeS1uZkJTZFY4akdRSGVjUThkdldjbF9RclVMQzVJMktHQ0dYcWRGeFBvSHBCRlpDY0hYQWxKZjBxdW9xNk1zYWIyM2psSElvdWtTam5fWW1mZjZXaElyNHBHajJBQVFxYU10bVlOc0ZZei10Qm1EMUs0bTJUY21ISGZtVjI3Y3lGdTd1V2tYSUY5dHhiN0w4bnA4d9IBsgFBVV95cUxOcnhtVVBlTnBacU1rTWVCN1BnVy1BTnN2NVU1TlRPcjd0Zko0c0tRX1k3MUF1YmdPNHd4OE52SVdGQ05BZHRQeGlvOTNBRk5KYXM4YUxBdHhCLTZTRkFQNWdDSElpZEpRWjh2UG9ObDljYnRxel9OaFN5MlRkMmtzUWpzUGt3MEdqd3hYY1Ewb2RBdGY3Z1UyeFN5QzZEZXFiTjJLOXg3WUhGSHFSbnhnczJR?oc=5&hl=es-419&gl=US&ceid=US:es-419"
+          },
+          {
+            "source": "AS",
+            "title": "Alineación posible del Elche ante el Sevilla en LaLiga EA Sports - Diario AS",
+            "published_at": "2026-12-10T22:50:16+00:00",
+            "snippet": "Alineación posible del Elche ante el Sevilla en LaLiga EA Sports Diario AS",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4ddIBvAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4dQ?oc=5",
+            "role": "probable_lineup_evidence",
+            "covered_sides": [
+              "local",
+              "visitante"
+            ],
+            "evidence_level": "trusted_media_recent",
+            "evidence_rank": 2,
+            "search_query": "elche sevilla (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")",
+            "resolved_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4ddIBvAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4dQ?oc=5&hl=es-419&gl=US&ceid=US:es-419"
+          },
+          {
+            "source": "Estadio Deportivo",
+            "title": "Alineaciones Elche - Sevilla: alineación probable de Elche y Sevilla en la jornada 16 de LaLiga - Estadio Deportivo",
+            "published_at": "2026-12-10T19:00:00+00:00",
+            "snippet": "Alineaciones Elche - Sevilla: alineación probable de Elche y Sevilla en la jornada 16 de LaLiga Estadio Deportivo",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQlZNXzVYWlcyZ0ZyakhtWjQ5bkhEbkxGb0dwSEF1ZkhuVERtaUdXZmVaajJrVzVYQXFqOWpvMVpHd3NhWlI1RzRKYUhJSFY3Z0FDMUNhVDg2VDhuY2NYOFBzMzdGOVJHRlNyTEphYlNzbmkyaGRWdHRoYlg1VHNJN1kzSGlHOFQzQUVnQU0zRFpaZWlOMnVPS3VZNFdhLWFtekpRTkkzUmM3MlUwaDRjMHdlQ2xUMDE2QU9MeGRhcFpfaDRocktIei13dGdGQUpSN1JwZnhhUWxWLTRnQXlKd0ZwbXhtd3NNejAzcnlYcUl2c2lCTWlObEpUcld0c0E?oc=5",
+            "role": "probable_lineup_evidence",
+            "covered_sides": [
+              "local",
+              "visitante"
+            ],
+            "evidence_level": "trusted_media_recent",
+            "evidence_rank": 2,
+            "search_query": "elche sevilla (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")",
+            "resolved_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQlZNXzVYWlcyZ0ZyakhtWjQ5bkhEbkxGb0dwSEF1ZkhuVERtaUdXZmVaajJrVzVYQXFqOWpvMVpHd3NhWlI1RzRKYUhJSFY3Z0FDMUNhVDg2VDhuY2NYOFBzMzdGOVJHRlNyTEphYlNzbmkyaGRWdHRoYlg1VHNJN1kzSGlHOFQzQUVnQU0zRFpaZWlOMnVPS3VZNFdhLWFtekpRTkkzUmM3MlUwaDRjMHdlQ2xUMDE2QU9MeGRhcFpfaDRocktIei13dGdGQUpSN1JwZnhhUWxWLTRnQXlKd0ZwbXhtd3NNejAzcnlYcUl2c2lCTWlObEpUcld0c0E?oc=5&hl=es-419&gl=US&ceid=US:es-419"
+          }
+        ],
+        "lineup_evidence": {
+          "policy": "both_sides_required_for_probable",
+          "hierarchy": [
+            "official_lineup",
+            "trusted_media_both_sides",
+            "official_history",
+            "model_estimate"
+          ],
+          "level": "trusted_media_both_sides",
+          "local": {
+            "grounded": true,
+            "sources": [
+              {
+                "source": "AS",
+                "title": "Alineación posible del Sevilla ante el Elche en LaLiga EA Sports - Diario AS",
+                "published_at": "2026-12-10T22:51:27+00:00",
+                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb01CeS1uZkJTZFY4akdRSGVjUThkdldjbF9RclVMQzVJMktHQ0dYcWRGeFBvSHBCRlpDY0hYQWxKZjBxdW9xNk1zYWIyM2psSElvdWtTam5fWW1mZjZXaElyNHBHajJBQVFxYU10bVlOc0ZZei10Qm1EMUs0bTJUY21ISGZtVjI3Y3lGdTd1V2tYSUY5dHhiN0w4bnA4d9IBsgFBVV95cUxOcnhtVVBlTnBacU1rTWVCN1BnVy1BTnN2NVU1TlRPcjd0Zko0c0tRX1k3MUF1YmdPNHd4OE52SVdGQ05BZHRQeGlvOTNBRk5KYXM4YUxBdHhCLTZTRkFQNWdDSElpZEpRWjh2UG9ObDljYnRxel9OaFN5MlRkMmtzUWpzUGt3MEdqd3hYY1Ewb2RBdGY3Z1UyeFN5QzZEZXFiTjJLOXg3WUhGSHFSbnhnczJR?oc=5",
+                "evidence_level": "trusted_media_recent",
+                "evidence_rank": 2
+              },
+              {
+                "source": "AS",
+                "title": "Alineación posible del Elche ante el Sevilla en LaLiga EA Sports - Diario AS",
+                "published_at": "2026-12-10T22:50:16+00:00",
+                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4ddIBvAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4dQ?oc=5",
+                "evidence_level": "trusted_media_recent",
+                "evidence_rank": 2
+              },
+              {
+                "source": "Estadio Deportivo",
+                "title": "Alineaciones Elche - Sevilla: alineación probable de Elche y Sevilla en la jornada 16 de LaLiga - Estadio Deportivo",
+                "published_at": "2026-12-10T19:00:00+00:00",
+                "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQlZNXzVYWlcyZ0ZyakhtWjQ5bkhEbkxGb0dwSEF1ZkhuVERtaUdXZmVaajJrVzVYQXFqOWpvMVpHd3NhWlI1RzRKYUhJSFY3Z0FDMUNhVDg2VDhuY2NYOFBzMzdGOVJHRlNyTEphYlNzbmkyaGRWdHRoYlg1VHNJN1kzSGlHOFQzQUVnQU0zRFpaZWlOMnVPS3VZNFdhLWFtekpRTkkzUmM3MlUwaDRjMHdlQ2xUMDE2QU9MeGRhcFpfaDRocktIei13dGdGQUpSN1JwZnhhUWxWLTRnQXlKd0ZwbXhtd3NNejAzcnlYcUl2c2lCTWlObEpUcld0c0E?oc=5",
+                "evidence_level": "trusted_media_recent",
+                "evidence_rank": 2
+              }
+            ]
+          },
+          "visitante": {
+            "grounded": true,
+            "sources": [
+              {
+                "source": "AS",
+                "title": "Alineación posible del Sevilla ante el Elche en LaLiga EA Sports - Diario AS",
+                "published_at": "2026-12-10T22:51:27+00:00",
+                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb01CeS1uZkJTZFY4akdRSGVjUThkdldjbF9RclVMQzVJMktHQ0dYcWRGeFBvSHBCRlpDY0hYQWxKZjBxdW9xNk1zYWIyM2psSElvdWtTam5fWW1mZjZXaElyNHBHajJBQVFxYU10bVlOc0ZZei10Qm1EMUs0bTJUY21ISGZtVjI3Y3lGdTd1V2tYSUY5dHhiN0w4bnA4d9IBsgFBVV95cUxOcnhtVVBlTnBacU1rTWVCN1BnVy1BTnN2NVU1TlRPcjd0Zko0c0tRX1k3MUF1YmdPNHd4OE52SVdGQ05BZHRQeGlvOTNBRk5KYXM4YUxBdHhCLTZTRkFQNWdDSElpZEpRWjh2UG9ObDljYnRxel9OaFN5MlRkMmtzUWpzUGt3MEdqd3hYY1Ewb2RBdGY3Z1UyeFN5QzZEZXFiTjJLOXg3WUhGSHFSbnhnczJR?oc=5",
+                "evidence_level": "trusted_media_recent",
+                "evidence_rank": 2
+              },
+              {
+                "source": "AS",
+                "title": "Alineación posible del Elche ante el Sevilla en LaLiga EA Sports - Diario AS",
+                "published_at": "2026-12-10T22:50:16+00:00",
+                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4ddIBvAFBVV95cUxPdmFOX25BbVFHWm9wX3VkYUpRUzZOZVE5ZllWRmFYNU5Jc0N6VkgzNUVabnJROVotN013ZHlnZ2g0N0dKNWZrak93eDNqN1ZaUFU1STZnU3NueHFQb1VYd2ZSNUx1dk9ENHdQdWxLZUFkSzNWLUFTVFU5SkFiX3hvRW9lemdXYXR0UkVQLWNkb3RocTFfZTFMNVBpZXBzcDhzdVRtdXdqcnlLUGgxU0VhcmlMeG1xelBULTM4dQ?oc=5",
+                "evidence_level": "trusted_media_recent",
+                "evidence_rank": 2
+              },
+              {
+                "source": "Estadio Deportivo",
+                "title": "Alineaciones Elche - Sevilla: alineación probable de Elche y Sevilla en la jornada 16 de LaLiga - Estadio Deportivo",
+                "published_at": "2026-12-10T19:00:00+00:00",
+                "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQlZNXzVYWlcyZ0ZyakhtWjQ5bkhEbkxGb0dwSEF1ZkhuVERtaUdXZmVaajJrVzVYQXFqOWpvMVpHd3NhWlI1RzRKYUhJSFY3Z0FDMUNhVDg2VDhuY2NYOFBzMzdGOVJHRlNyTEphYlNzbmkyaGRWdHRoYlg1VHNJN1kzSGlHOFQzQUVnQU0zRFpaZWlOMnVPS3VZNFdhLWFtekpRTkkzUmM3MlUwaDRjMHdlQ2xUMDE2QU9MeGRhcFpfaDRocktIei13dGdGQUpSN1JwZnhhUWxWLTRnQXlKd0ZwbXhtd3NNejAzcnlYcUl2c2lCTWlObEpUcld0c0E?oc=5",
+                "evidence_level": "trusted_media_recent",
+                "evidence_rank": 2
+              }
+            ]
+          }
+        },
+        "evidence_scope": "trusted_media_both_sides",
+        "probable_refresh_windows": {
+          "T-940m": "2026-12-11T05:20:23.809319+01:00"
+        },
+        "probable_refresh_window_last": "T-940m",
+        "source_updated_at": "2026-12-11T05:20:23.809319+01:00",
+        "critical_probable_generated_at": "2026-12-11T05:20:23.809319+01:00",
+        "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
+        "player_props_checked_at": "2026-12-11T05:20:23.809319+01:00",
+        "player_props_lineup_status": "probable"
       },
       "venue_meta": {
         "name": "Martínez Valero",
@@ -1469089,7 +1469882,8 @@
           "official_lineup": false,
           "weather": false,
           "market_odds": false
-        }
+        },
+        "refreshed_at": "2026-12-11T05:21:11.676488+01:00"
       },
       "prediction_factors": [
         {
@@ -1469127,7 +1469921,8 @@
         "decision": "eligible",
         "label": "Pronóstico publicable",
         "reasons": [],
-        "policy": "abstención automática por incertidumbre o falta de evidencia"
+        "policy": "abstención automática por incertidumbre o falta de evidencia",
+        "refreshed_at": "2026-12-11T05:21:11.676488+01:00"
       },
       "state_simulation": {
         "method": "monte_carlo_5min_game_state_v1",
@@ -1469967,27 +1470762,27 @@
         "status": "estimado",
         "evidence": "baja",
         "home": {
-          "key_players": 0,
-          "expected_minutes_avg": null,
-          "starter_probability_avg_pct": null,
-          "attack_presence_index": null,
+          "key_players": 11,
+          "expected_minutes_avg": 82.0,
+          "starter_probability_avg_pct": 88,
+          "attack_presence_index": 22.45,
           "listed_absences": 0,
           "official_absences": 0,
           "confidence_penalty_pp": 0.0
         },
         "away": {
-          "key_players": 0,
-          "expected_minutes_avg": null,
-          "starter_probability_avg_pct": null,
-          "attack_presence_index": null,
+          "key_players": 11,
+          "expected_minutes_avg": 82.0,
+          "starter_probability_avg_pct": 88,
+          "attack_presence_index": 17.64,
           "listed_absences": 0,
           "official_absences": 0,
           "confidence_penalty_pp": 0.0
         },
-        "attack_presence_edge": null,
+        "attack_presence_edge": 4.81,
         "confidence_penalty_pp": 5.0,
         "probability_adjustment": "not_applied",
-        "method": "minutos × probabilidad de titularidad × producción observada; las bajas oficiales penalizan confianza. No altera el 1X2 sin validación histórica."
+        "method": "actualización intradía de minutos/producción/bajas; no altera 1X2 puro sin gate histórico"
       },
       "match_uid": "laliga:2026:20261211:elche:sevilla",
       "provenance": {
@@ -1470396,6 +1471191,103 @@
               "photo": null
             }
           ]
+        }
+      },
+      "operational_checks": {
+        "absences_checked_at": "2026-12-11T05:20:19.037871+01:00",
+        "absences_check_result": "fixture_not_found",
+        "player_props_checked_at": "2026-12-11T05:20:23.809319+01:00",
+        "player_props_check_result": "complete_hybrid"
+      },
+      "matchday_player_rates": {
+        "checked_at": "2026-12-11T05:20:23.809319+01:00",
+        "source": "API-Football · players",
+        "season": 2026,
+        "league_id": 140,
+        "min_sample_minutes": 45,
+        "local": [],
+        "visitante": []
+      },
+      "prediction_live_refresh": {
+        "checked_at": "2026-12-11T05:21:11.676488+01:00",
+        "cadence_target_minutes": 5,
+        "model_retrained": false,
+        "pure_model_probs_changed": false,
+        "reacts_to": [
+          "weather",
+          "lineup",
+          "absences",
+          "market"
+        ]
+      },
+      "coverage": {
+        "schema_version": 2,
+        "complete": false,
+        "items": {
+          "fixture": {
+            "state": "ok",
+            "required": true,
+            "checked_at": "2026-12-10T16:28:28.713837+01:00",
+            "source": "football_data",
+            "detail": "calendario cargado"
+          },
+          "weather": {
+            "state": "scheduled",
+            "required": false,
+            "detail": "ventana T−8h",
+            "freshness_known": false,
+            "ttl_hours": 12
+          },
+          "absences": {
+            "state": "ok",
+            "required": false,
+            "checked_at": "2026-12-11T05:20:19.037871+01:00",
+            "source": "API-Football",
+            "detail": "fixture_not_found",
+            "freshness_known": true,
+            "ttl_hours": 12
+          },
+          "lineup_probable": {
+            "state": "scheduled",
+            "required": false,
+            "checked_at": "2026-12-11T05:20:23.809319+01:00",
+            "source": "Gemini",
+            "detail": "ventana T−3h",
+            "freshness_known": true,
+            "ttl_hours": 24
+          },
+          "lineup_official": {
+            "state": "scheduled",
+            "required": false,
+            "detail": "ventana T−60/T−30"
+          },
+          "odds": {
+            "state": "missing",
+            "required": true,
+            "detail": "se exige en las 24 h previas",
+            "freshness_known": false,
+            "ttl_hours": 6
+          }
+        },
+        "missing_required": [
+          "odds"
+        ]
+      },
+      "match_quality": {
+        "score": 40.0,
+        "tier": "insufficient",
+        "verified": 0.4,
+        "required_missing": [
+          "odds"
+        ],
+        "components": {
+          "fixture": 100.0,
+          "weather": 0.0,
+          "absences": 100.0,
+          "lineup_probable": 0.0,
+          "lineup_official": 0.0,
+          "odds": 0.0,
+          "players": 50.0
         }
       }
     },
@@ -1471616,16 +1472508,15 @@
           "Adrián de la Fuente",
           "Manuel Sánchez",
           "Oriol Rey",
-          "Carlos Álvarez",
           "Jon Olasagasti",
           "Roger Brugué",
           "Víctor García",
-          "Iván Romero"
+          "Iván Romero",
+          "Nacho Pérez"
         ],
         "visitante": [
           "Sivera",
           "Jonny Otto",
-          "Nikola Maraš",
           "Facundo Garcés",
           "Nahuel Tenaglia",
           "Aleñà",
@@ -1471633,7 +1472524,8 @@
           "Carlos Benavidez",
           "Mariano Díaz",
           "Lucas Boyé",
-          "Toni Martínez"
+          "Toni Martínez",
+          "Ville Koski"
         ],
         "posiciones_local": [
           "POR",
@@ -1471643,25 +1472535,25 @@
           "LD",
           "MC",
           "MCD",
-          "MC",
           "EI",
           "DC",
-          "ED"
+          "ED",
+          "LD"
         ],
         "posiciones_visitante": [
           "POR",
           "LI",
           "DFC",
           "DFC",
-          "LD",
           "MC",
           "MCD",
           "MC",
           "EI",
           "DC",
-          "ED"
+          "ED",
+          "LD"
         ],
-        "formacion_local": "4-3-3",
+        "formacion_local": "5-2-3",
         "formacion_visitante": "4-3-3",
         "positions_inferred": true,
         "bajas_local": [],
@@ -1471689,7 +1472581,19 @@
         "ts": "2026-08-31T08:21:28.703587+00:00",
         "fuente": "Motor estadístico local",
         "input_fingerprint": "b5930de7ab018f82",
-        "cache_status": "recuperado_de_cache"
+        "cache_status": "recuperado_de_cache",
+        "source_quality": "roster_grounded",
+        "lineup_kind": "roster_reconstructed",
+        "current_squad_validated_at": "2026-12-11T05:20:08.215530+01:00",
+        "current_squad_conflicts": {
+          "local": [
+            "Carlos Álvarez"
+          ],
+          "visitante": [
+            "Nikola Maraš"
+          ]
+        },
+        "display_warning": "XI probable reconstruido con la plantilla vigente: se sustituyeron jugadores que ya no constan en el club por titulares probables de la plantilla actual."
       },
       "venue_meta": {
         "name": "Ciutat de València",
@@ -1472626,6 +1473530,366 @@
       },
       "source_refs": {
         "football_data": "564782"
+      },
+      "current_squads": {
+        "season_context": 2026,
+        "local": {
+          "team": "Levante UD",
+          "source": "cache current squad",
+          "checked_at": "2026-12-10T11:46:34.243599+01:00",
+          "players": [
+            {
+              "name": "Jeremy Toljan",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Manuel Sánchez",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Víctor García",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Oriol Rey",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Iván Romero",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Adrián de la Fuente",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Paco Cortés",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Nacho Pérez",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Enzo Bardeli",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Marc Santos",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Maty Ryan",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pablo Cuñat",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Aïssa Mandi",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jorge Cabello",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jon Olasagasti",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Hugo Sotelo",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Dani Requena",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Roger Brugué",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Thiago Fernandez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Karl Etta Eyong",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Yanis Musuayi",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ifeanyi Ndukwe",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Axel Tape",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Petar Ratkov",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        },
+        "visitante": {
+          "team": "Deportivo Alavés",
+          "source": "cache current squad",
+          "checked_at": "2026-12-10T11:46:34.243599+01:00",
+          "players": [
+            {
+              "name": "Nahuel Tenaglia",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Mikel Rodríguez",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Lucas Boyé",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ander Guevara",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Antonio Blanco",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Aitor Mañas",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ángel Pérez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ville Koski",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Sivera",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Adrian Rodriguez",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jonny Otto",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Facundo Garcés",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Hugo Novoa",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Nicolas Valentini",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Yusi",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Aleñà",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Denís Suárez",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Carlos Benavidez",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pablo Ibáñez Tébar",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Selu Diallo",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Mariano Díaz",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Toni Martínez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Miguel Rodríguez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Abde Rebbach",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Xanet Oláiz",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        }
       }
     },
     {
@@ -1473854,7 +1475118,7 @@
           "Nathan-Dylan Saliba",
           "Ayoze Pérez",
           "Nicolas Pépé",
-          "Hugo López"
+          "Carlos Romero"
         ],
         "visitante": [
           "Augusto Batalla",
@@ -1473880,7 +1475144,7 @@
           "MC",
           "EI",
           "DC",
-          "ED"
+          "LD"
         ],
         "posiciones_visitante": [
           "POR",
@@ -1473895,7 +1475159,7 @@
           "DC",
           "ED"
         ],
-        "formacion_local": "4-3-3",
+        "formacion_local": "5-3-2",
         "formacion_visitante": "4-3-3",
         "positions_inferred": true,
         "bajas_local": [],
@@ -1473923,7 +1475187,16 @@
         "ts": "2026-08-31T08:21:28.703587+00:00",
         "fuente": "Motor estadístico local",
         "input_fingerprint": "43d43b46edf3233f",
-        "cache_status": "recuperado_de_cache"
+        "cache_status": "recuperado_de_cache",
+        "source_quality": "roster_grounded",
+        "lineup_kind": "roster_reconstructed",
+        "current_squad_validated_at": "2026-12-11T05:20:08.215530+01:00",
+        "current_squad_conflicts": {
+          "local": [
+            "Hugo López"
+          ]
+        },
+        "display_warning": "XI probable reconstruido con la plantilla vigente: se sustituyeron jugadores que ya no constan en el club por titulares probables de la plantilla actual."
       },
       "venue_meta": {
         "name": "Estadio de la Cerámica",
@@ -1474860,6 +1476133,387 @@
       },
       "source_refs": {
         "football_data": "564784"
+      },
+      "current_squads": {
+        "season_context": 2026,
+        "local": {
+          "team": "Villarreal CF",
+          "source": "cache current squad",
+          "checked_at": "2026-12-10T11:46:34.243599+01:00",
+          "players": [
+            {
+              "name": "Georges Mikautadze",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alberto Moleiro",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ayoze Pérez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Gerard Moreno",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Juan Foyth",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Santiago Comesaña",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ilias Akhomach",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Renato Veiga",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Carlos Romero",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Tajon Buchanan",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Santiago Mouriño",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Carlos Macià",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Péter Gulácsi",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Luiz Lúcio Reis Júnior",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Ruben Gomez",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Logan Costa",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alex Freeman",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Sergi Cardona",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pau Navarro",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pape Gueye",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alassane Diatta",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Nicolas Pépé",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Tani Oluwaseyi",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Nathan-Dylan Saliba",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Nízar El Jmili",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        },
+        "visitante": {
+          "team": "Rayo Vallecano de Madrid",
+          "source": "cache current squad",
+          "checked_at": "2026-12-10T11:46:34.243599+01:00",
+          "players": [
+            {
+              "name": "Álvaro García",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Sergio Camello",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jorge de Frutos",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Unai López",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Florian Lejeune",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Iván Balliu",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Óscar Valentín",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Isi Palazón",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pathé Ciss",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Augusto Batalla",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pedro Díaz",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pelayo Fernández",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Jozhua Vertrouwd",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Dani Cárdenas",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Luiz Felipe",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Marash Kumbulla",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Andrei Rațiu",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Randy Ntekja",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Raúl de Tomás",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Alexandre Alemão",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Fran Perez",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Georgiy Tsitaishvili",
+              "position": "Offence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Pedrosa",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Gnangoro Bouare",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Emil Audero",
+              "position": "Goalkeeper",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Mujaid Sadick",
+              "position": "Defence",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            },
+            {
+              "name": "Rayane Belaid",
+              "position": "Midfield",
+              "player_id": null,
+              "number": null,
+              "photo": null
+            }
+          ]
+        }
       }
     },
     {
@@ -1842886,18 +1844540,18 @@
       "policy": "TTL dinámico por kickoff y créditos restantes"
     },
     "current_squads": {
-      "checked_at": "2026-12-10T16:31:15.374006+01:00",
+      "checked_at": "2026-12-11T05:20:59.760592+01:00",
       "season_context": 2026,
       "scope": "LaLiga+Segunda completas; Champions/próximos por fallback",
       "roster_ttl_hours": 24,
-      "target_matches": 1,
+      "target_matches": 3,
       "football_data_leagues_refreshed": [],
       "teams_fetched": 0,
       "api_fallback_teams_fetched": 0,
       "stale_players_purged": 0,
       "players_added": 0,
       "players_metadata_updated": 0,
-      "lineup_conflicts": 0,
+      "lineup_conflicts": 13,
       "api_quota_remaining_before": 99,
       "api_quota_reserve": 30
     }
@@ -1842951,14 +1844605,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-12-10T16:31:41.896619+01:00",
+    "generated_at": "2026-12-11T05:21:11.676488+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 264,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-12-10T16:31:41.896619+01:00",
+        "available_at": "2026-12-11T05:21:11.676488+01:00",
         "coverage": {
           "covered": 264,
           "eligible": 264,
@@ -1842980,7 +1844634,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-12-10T16:31:41.896619+01:00",
+        "available_at": "2026-12-11T05:21:11.676488+01:00",
         "coverage": {
           "covered": 264,
           "eligible": 264,
@@ -1843001,7 +1844655,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-12-10T16:31:41.896619+01:00",
+        "available_at": "2026-12-11T05:21:11.676488+01:00",
         "coverage": {
           "covered": 228,
           "eligible": 264,
@@ -1843106,7 +1844760,7 @@
       {
         "feature": "lineups_absences_minutes",
         "source": "API-Football oficial + medios recientes + continuidad histórica + snapshots pre-match",
-        "available_at": "2026-12-09T14:01:02.110807+01:00",
+        "available_at": "2026-12-11T05:20:23.809319+01:00",
         "coverage": {
           "covered": 264,
           "eligible": 264,
@@ -1843127,11 +1844781,11 @@
       {
         "feature": "player_props",
         "source": "API-Football /players + XI probable/oficial; estimación trazable solo para huecos sin muestra",
-        "available_at": "2026-12-09T14:01:02.110807+01:00",
+        "available_at": "2026-12-11T05:20:23.809319+01:00",
         "coverage": {
-          "covered": 0,
+          "covered": 1,
           "eligible": 264,
-          "pct": 0.0,
+          "pct": 0.4,
           "scope": "upcoming_with_prediction"
         },
         "uses": [
@@ -1843147,7 +1844801,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-12-10T16:31:41.896619+01:00",
+        "available_at": "2026-12-11T05:21:11.676488+01:00",
         "coverage": {
           "covered": 228,
           "eligible": 264,
