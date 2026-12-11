@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-11T13:16:30.739995+01:00",
+  "generated_at": "2026-12-11T13:22:13.812770+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "29",
@@ -1464330,7 +1464330,7 @@
           "weather": true,
           "market_odds": false
         },
-        "refreshed_at": "2026-12-11T13:16:30.739995+01:00"
+        "refreshed_at": "2026-12-11T13:22:13.812770+01:00"
       },
       "prediction_factors": [
         {
@@ -1464374,7 +1464374,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-11T13:16:30.739995+01:00"
+        "refreshed_at": "2026-12-11T13:22:13.812770+01:00"
       },
       "state_simulation": {
         "method": "monte_carlo_5min_game_state_v1",
@@ -1465251,7 +1465251,7 @@
         "football_data": "564783"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-11T13:16:06.464430+01:00",
+        "weather_checked_at": "2026-12-11T13:21:50.648847+01:00",
         "weather_check_result": "ok",
         "fixture_checked_at": "2026-12-11T13:02:07.625826+01:00",
         "fixture_check_result": "not_found",
@@ -1465700,7 +1465700,7 @@
           "wind_kmh": 5.9,
           "weather_code": 0
         },
-        "applied_at": "2026-12-11T13:16:30.739995+01:00",
+        "applied_at": "2026-12-11T13:22:13.812770+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1465759,7 +1465759,7 @@
         "method": "recálculo intradía conservador; 1X2 puro intacto hasta gate histórico"
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-11T13:16:30.739995+01:00",
+        "checked_at": "2026-12-11T13:22:13.812770+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1844422,14 +1844422,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-12-11T13:16:30.739995+01:00",
+    "generated_at": "2026-12-11T13:22:13.812770+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 264,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-12-11T13:16:30.739995+01:00",
+        "available_at": "2026-12-11T13:22:13.812770+01:00",
         "coverage": {
           "covered": 264,
           "eligible": 264,
@@ -1844451,7 +1844451,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-12-11T13:16:30.739995+01:00",
+        "available_at": "2026-12-11T13:22:13.812770+01:00",
         "coverage": {
           "covered": 264,
           "eligible": 264,
@@ -1844472,7 +1844472,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-12-11T13:16:30.739995+01:00",
+        "available_at": "2026-12-11T13:22:13.812770+01:00",
         "coverage": {
           "covered": 228,
           "eligible": 264,
@@ -1844618,7 +1844618,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-12-11T13:16:30.739995+01:00",
+        "available_at": "2026-12-11T13:22:13.812770+01:00",
         "coverage": {
           "covered": 228,
           "eligible": 264,
