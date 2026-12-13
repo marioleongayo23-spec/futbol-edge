@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-13T11:23:05.170392+01:00",
+  "generated_at": "2026-12-13T11:29:59.362185+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "30",
@@ -1501421,7 +1501421,7 @@
           "modelProb": 0.5881,
           "edge": 0.0351,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "ou25",
@@ -1501430,7 +1501430,7 @@
           "modelProb": 0.4119,
           "edge": -0.1927,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1503923,13 +1503923,14 @@
           "weather": true,
           "market_odds": true
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00",
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00",
         "raw_score_before_freshness_gate": 90.0,
         "data_freshness_gate_applied": true,
         "data_freshness_gate_status": "warning",
         "data_freshness_missing": [
           "probable_lineup",
-          "odds"
+          "odds",
+          "player_props"
         ],
         "data_freshness_conflicts": []
       },
@@ -1503969,16 +1503970,17 @@
         "decision": "no_pick",
         "label": "Sin apuesta recomendada · datos por completar",
         "reasons": [
-          "gate T-2h no listo: probable_lineup, odds"
+          "gate T-2h no listo: probable_lineup, odds, player_props"
         ],
         "policy": "abstención automática: el gate T-2h debe estar ready para publicar apuesta",
-        "refreshed_at": "2026-12-13T11:23:05.170392+01:00",
+        "refreshed_at": "2026-12-13T11:29:59.362185+01:00",
         "data_freshness_gate": {
           "status": "warning",
-          "checked_at": "2026-12-13T11:23:05.170392+01:00",
+          "checked_at": "2026-12-13T11:29:59.362185+01:00",
           "missing_or_stale": [
             "probable_lineup",
-            "odds"
+            "odds",
+            "player_props"
           ],
           "hard_conflicts": []
         }
@@ -1504853,7 +1504855,7 @@
           "wind_kmh": 3.3,
           "weather_code": 0
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1505703,7 +1505705,7 @@
         "football_data_uk": "248602126"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
@@ -1505725,7 +1505727,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1505738,21 +1505740,22 @@
       },
       "matchday_freshness": {
         "status": "warning",
-        "checked_at": "2026-12-13T11:23:05.170392+01:00",
-        "minutes_to_kickoff": 96.9,
+        "checked_at": "2026-12-13T11:29:59.362185+01:00",
+        "minutes_to_kickoff": 90.0,
         "all_fresh": false,
         "requires_retry": true,
         "missing_or_stale": [
           "probable_lineup",
-          "odds"
+          "odds",
+          "player_props"
         ],
         "hard_conflicts": [],
         "checks": {
           "weather": {
             "ok": true,
             "state": "fresh_kickoff_forecast",
-            "checked_at": "2026-12-13T11:21:31.562643+01:00",
-            "age_minutes": 1.6,
+            "checked_at": "2026-12-13T11:28:27.355582+01:00",
+            "age_minutes": 1.5,
             "max_age_minutes": 10,
             "forecast_for": "2026-12-13T13:00:00",
             "kickoff_hour_match": true
@@ -1505761,14 +1505764,14 @@
             "ok": true,
             "state": "fresh",
             "checked_at": "2026-12-13T11:04:04.000558+01:00",
-            "age_minutes": 19.0,
+            "age_minutes": 25.9,
             "max_age_minutes": 95
           },
           "probable_lineup": {
             "ok": false,
             "state": "fresh_but_untrusted_estimate",
             "checked_at": "2026-12-13T11:21:56.288761+01:00",
-            "age_minutes": 1.1,
+            "age_minutes": 8.1,
             "max_age_minutes": 15,
             "lineup_status": "estimado",
             "source_quality": null,
@@ -1505797,10 +1505800,10 @@
             "raw_state": null
           },
           "player_props": {
-            "ok": true,
-            "state": "fresh",
+            "ok": false,
+            "state": "missing_stale_or_low_sample",
             "checked_at": "2026-12-13T11:07:48.114256+01:00",
-            "age_minutes": 15.3,
+            "age_minutes": 22.2,
             "max_age_minutes": 20,
             "real_players": 22,
             "target_players": 22
@@ -1505808,7 +1505811,7 @@
           "prediction": {
             "ok": true,
             "state": "fresh",
-            "checked_at": "2026-12-13T11:23:01.212396+01:00",
+            "checked_at": "2026-12-13T11:29:55.495717+01:00",
             "age_minutes": 0.1,
             "max_age_minutes": 10
           }
@@ -1506856,7 +1506859,7 @@
           "modelProb": 0.4815,
           "edge": 0.029,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1506872,7 +1506875,7 @@
           "modelProb": 0.5185,
           "edge": -0.138,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1508708,13 +1508711,13 @@
           "Marcos Llorente",
           "Robin Le Normand",
           "Koke",
+          "Julián Álvarez",
           "Dávid Hancko",
           "Jorge Domínguez",
           "Morten Hjulmand",
           "Rodrigo Mendoza",
           "Ademola Lookman",
-          "Giuliano Simeone",
-          "Arnau Ortiz"
+          "Giuliano Simeone"
         ],
         "visitante": [
           "Cesar Tarrega",
@@ -1508734,11 +1508737,11 @@
           "LI",
           "DFC",
           "MC",
+          "EI",
           "DFC",
           "LD",
           "MCD",
           "MC",
-          "EI",
           "DC",
           "ED"
         ],
@@ -1508776,11 +1508779,11 @@
             "a": 0.01,
             "r": 0.02,
             "rp": 0.01,
-            "fc": 0.23,
+            "fc": 0.24,
             "fr": 0.1,
             "t": 0.02,
-            "min": 76.0,
-            "tit": 0.74,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1508798,16 +1508801,16 @@
           },
           {
             "jugador": "Marcos Llorente",
-            "position": "LI",
+            "position": "LD",
             "g": 0.05,
-            "a": 0.14,
+            "a": 0.13,
             "r": 0.79,
             "rp": 0.22,
-            "fc": 1.11,
-            "fr": 0.84,
-            "t": 0.19,
-            "min": 76.0,
-            "tit": 0.74,
+            "fc": 1.13,
+            "fr": 0.83,
+            "t": 0.2,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1508830,11 +1508833,92 @@
             "a": 0.02,
             "r": 0.67,
             "rp": 0.18,
-            "fc": 1.3,
-            "fr": 0.54,
-            "t": 0.26,
-            "min": 76.0,
-            "tit": 0.74,
+            "fc": 1.33,
+            "fr": 0.53,
+            "t": 0.27,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.89,
+              "a": 1.36,
+              "r": 16.0,
+              "rp": 5.6,
+              "fc": 11.03,
+              "fr": 11.09,
+              "t": 1.79
+            }
+          },
+          {
+            "jugador": "José María Giménez",
+            "position": "DFC",
+            "g": 0.06,
+            "a": 0.02,
+            "r": 0.67,
+            "rp": 0.18,
+            "fc": 1.33,
+            "fr": 0.53,
+            "t": 0.27,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.89,
+              "a": 1.36,
+              "r": 16.0,
+              "rp": 5.6,
+              "fc": 11.03,
+              "fr": 11.09,
+              "t": 1.79
+            }
+          },
+          {
+            "jugador": "Javi Galán",
+            "position": "LI",
+            "g": 0.05,
+            "a": 0.13,
+            "r": 0.79,
+            "rp": 0.22,
+            "fc": 1.13,
+            "fr": 0.83,
+            "t": 0.2,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.89,
+              "a": 1.36,
+              "r": 16.0,
+              "rp": 5.6,
+              "fc": 11.03,
+              "fr": 11.09,
+              "t": 1.79
+            }
+          },
+          {
+            "jugador": "Rodrigo De Paul",
+            "position": "MC",
+            "g": 0.14,
+            "a": 0.15,
+            "r": 1.46,
+            "rp": 0.46,
+            "fc": 1.17,
+            "fr": 1.21,
+            "t": 0.18,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1508854,14 +1508938,14 @@
             "jugador": "Koke",
             "position": "MC",
             "g": 0.14,
-            "a": 0.17,
+            "a": 0.15,
             "r": 1.46,
             "rp": 0.46,
-            "fc": 1.15,
-            "fr": 1.23,
+            "fc": 1.17,
+            "fr": 1.21,
             "t": 0.18,
-            "min": 76.0,
-            "tit": 0.74,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1508878,98 +1508962,17 @@
             }
           },
           {
-            "jugador": "Dávid Hancko",
-            "position": "DFC",
-            "g": 0.06,
-            "a": 0.02,
-            "r": 0.67,
-            "rp": 0.18,
-            "fc": 1.3,
-            "fr": 0.54,
-            "t": 0.26,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 1.89,
-              "a": 1.36,
-              "r": 16.0,
-              "rp": 5.6,
-              "fc": 11.03,
-              "fr": 11.09,
-              "t": 1.79
-            }
-          },
-          {
-            "jugador": "Jorge Domínguez",
-            "position": "LD",
-            "g": 0.05,
-            "a": 0.14,
-            "r": 0.79,
-            "rp": 0.22,
-            "fc": 1.11,
-            "fr": 0.84,
-            "t": 0.19,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 1.89,
-              "a": 1.36,
-              "r": 16.0,
-              "rp": 5.6,
-              "fc": 11.03,
-              "fr": 11.09,
-              "t": 1.79
-            }
-          },
-          {
-            "jugador": "Morten Hjulmand",
-            "position": "MCD",
-            "g": 0.09,
-            "a": 0.11,
-            "r": 1.04,
-            "rp": 0.31,
-            "fc": 1.43,
-            "fr": 1.01,
-            "t": 0.25,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 1.89,
-              "a": 1.36,
-              "r": 16.0,
-              "rp": 5.6,
-              "fc": 11.03,
-              "fr": 11.09,
-              "t": 1.79
-            }
-          },
-          {
-            "jugador": "Rodrigo Mendoza",
+            "jugador": "Conor Gallagher",
             "position": "MC",
             "g": 0.14,
-            "a": 0.17,
+            "a": 0.15,
             "r": 1.46,
             "rp": 0.46,
-            "fc": 1.15,
-            "fr": 1.23,
+            "fc": 1.17,
+            "fr": 1.21,
             "t": 0.18,
-            "min": 76.0,
-            "tit": 0.74,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1508986,17 +1508989,44 @@
             }
           },
           {
-            "jugador": "Ademola Lookman",
+            "jugador": "Antoine Griezmann",
+            "position": "MP",
+            "g": 0.31,
+            "a": 0.26,
+            "r": 2.4,
+            "rp": 0.89,
+            "fc": 0.73,
+            "fr": 1.59,
+            "t": 0.1,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 1.89,
+              "a": 1.36,
+              "r": 16.0,
+              "rp": 5.6,
+              "fc": 11.03,
+              "fr": 11.09,
+              "t": 1.79
+            }
+          },
+          {
+            "jugador": "Samuel Lino",
             "position": "EI",
             "g": 0.38,
-            "a": 0.22,
+            "a": 0.2,
             "r": 2.82,
-            "rp": 1.1,
-            "fc": 0.65,
-            "fr": 1.68,
+            "rp": 1.12,
+            "fc": 0.67,
+            "fr": 1.65,
             "t": 0.09,
-            "min": 76.0,
-            "tit": 0.74,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509013,44 +1509043,17 @@
             }
           },
           {
-            "jugador": "Giuliano Simeone",
+            "jugador": "Julián Alvarez",
             "position": "DC",
-            "g": 0.52,
-            "a": 0.15,
-            "r": 3.45,
-            "rp": 1.37,
-            "fc": 0.94,
-            "fr": 1.42,
-            "t": 0.09,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 1.89,
-              "a": 1.36,
-              "r": 16.0,
-              "rp": 5.6,
-              "fc": 11.03,
-              "fr": 11.09,
-              "t": 1.79
-            }
-          },
-          {
-            "jugador": "Arnau Ortiz",
-            "position": "ED",
-            "g": 0.4,
-            "a": 0.21,
-            "r": 2.83,
-            "rp": 1.09,
-            "fc": 0.66,
-            "fr": 1.66,
-            "t": 0.08,
-            "min": 76.0,
-            "tit": 0.74,
+            "g": 0.56,
+            "a": 0.14,
+            "r": 3.46,
+            "rp": 1.4,
+            "fc": 0.96,
+            "fr": 1.4,
+            "t": 0.1,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509069,17 +1509072,17 @@
         ],
         "clave_visitante": [
           {
-            "jugador": "Cesar Tarrega",
-            "position": "LI",
-            "g": 0.03,
-            "a": 0.07,
-            "r": 0.44,
-            "rp": 0.13,
-            "fc": 1.07,
-            "fr": 0.94,
-            "t": 0.2,
-            "min": 76.0,
-            "tit": 0.74,
+            "jugador": "Giorgi Mamardashvili",
+            "position": "POR",
+            "g": 0.0,
+            "a": 0.0,
+            "r": 0.01,
+            "rp": 0.0,
+            "fc": 0.25,
+            "fr": 0.1,
+            "t": 0.03,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509096,17 +1509099,98 @@
             }
           },
           {
-            "jugador": "Jesus Vazquez Alcalde",
-            "position": "DFC",
-            "g": 0.04,
-            "a": 0.01,
-            "r": 0.37,
+            "jugador": "Thierry Correia",
+            "position": "LD",
+            "g": 0.02,
+            "a": 0.06,
+            "r": 0.34,
             "rp": 0.1,
-            "fc": 1.26,
-            "fr": 0.61,
-            "t": 0.27,
-            "min": 76.0,
-            "tit": 0.74,
+            "fc": 1.16,
+            "fr": 0.81,
+            "t": 0.22,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 0.86,
+              "a": 0.62,
+              "r": 7.3,
+              "rp": 2.6,
+              "fc": 11.09,
+              "fr": 11.03,
+              "t": 1.97
+            }
+          },
+          {
+            "jugador": "César Tárrega",
+            "position": "DFC",
+            "g": 0.03,
+            "a": 0.01,
+            "r": 0.29,
+            "rp": 0.08,
+            "fc": 1.36,
+            "fr": 0.52,
+            "t": 0.3,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 0.86,
+              "a": 0.62,
+              "r": 7.3,
+              "rp": 2.6,
+              "fc": 11.09,
+              "fr": 11.03,
+              "t": 1.97
+            }
+          },
+          {
+            "jugador": "Cristhian Mosquera",
+            "position": "DFC",
+            "g": 0.03,
+            "a": 0.01,
+            "r": 0.29,
+            "rp": 0.08,
+            "fc": 1.36,
+            "fr": 0.52,
+            "t": 0.3,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 0.86,
+              "a": 0.62,
+              "r": 7.3,
+              "rp": 2.6,
+              "fc": 11.09,
+              "fr": 11.03,
+              "t": 1.97
+            }
+          },
+          {
+            "jugador": "Jesús Vázquez",
+            "position": "LI",
+            "g": 0.02,
+            "a": 0.06,
+            "r": 0.34,
+            "rp": 0.1,
+            "fc": 1.16,
+            "fr": 0.81,
+            "t": 0.22,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509124,16 +1509208,70 @@
           },
           {
             "jugador": "Pepelu",
+            "position": "MCD",
+            "g": 0.04,
+            "a": 0.04,
+            "r": 0.45,
+            "rp": 0.13,
+            "fc": 1.5,
+            "fr": 0.97,
+            "t": 0.28,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 0.86,
+              "a": 0.62,
+              "r": 7.3,
+              "rp": 2.6,
+              "fc": 11.09,
+              "fr": 11.03,
+              "t": 1.97
+            }
+          },
+          {
+            "jugador": "Javi Guerra",
             "position": "MC",
-            "g": 0.08,
-            "a": 0.08,
-            "r": 0.8,
-            "rp": 0.27,
-            "fc": 1.11,
-            "fr": 1.37,
-            "t": 0.18,
-            "min": 76.0,
-            "tit": 0.74,
+            "g": 0.06,
+            "a": 0.07,
+            "r": 0.63,
+            "rp": 0.2,
+            "fc": 1.2,
+            "fr": 1.18,
+            "t": 0.2,
+            "min": 82.0,
+            "tit": 0.88,
+            "sample_minutes": 0,
+            "sample_quality": "sin_muestra_individual",
+            "source": "Modelo · rol + predicción de equipo",
+            "evidence_type": "model_estimate",
+            "prediction_kind": "role_team_residual_allocation",
+            "team_prediction_totals": {
+              "g": 0.86,
+              "a": 0.62,
+              "r": 7.3,
+              "rp": 2.6,
+              "fc": 11.09,
+              "fr": 11.03,
+              "t": 1.97
+            }
+          },
+          {
+            "jugador": "André Almeida",
+            "position": "MP",
+            "g": 0.13,
+            "a": 0.12,
+            "r": 1.04,
+            "rp": 0.38,
+            "fc": 0.75,
+            "fr": 1.55,
+            "t": 0.12,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509151,16 +1509289,16 @@
           },
           {
             "jugador": "Diego López",
-            "position": "EI",
-            "g": 0.22,
-            "a": 0.11,
-            "r": 1.55,
-            "rp": 0.64,
-            "fc": 0.63,
-            "fr": 1.87,
-            "t": 0.09,
-            "min": 76.0,
-            "tit": 0.74,
+            "position": "ED",
+            "g": 0.16,
+            "a": 0.09,
+            "r": 1.22,
+            "rp": 0.48,
+            "fc": 0.68,
+            "fr": 1.61,
+            "t": 0.1,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509178,16 +1509316,16 @@
           },
           {
             "jugador": "Luis Rioja",
-            "position": "DC",
-            "g": 0.31,
-            "a": 0.08,
-            "r": 1.89,
-            "rp": 0.79,
-            "fc": 0.91,
-            "fr": 1.59,
+            "position": "EI",
+            "g": 0.16,
+            "a": 0.09,
+            "r": 1.22,
+            "rp": 0.48,
+            "fc": 0.68,
+            "fr": 1.61,
             "t": 0.1,
-            "min": 76.0,
-            "tit": 0.74,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509204,152 +1509342,17 @@
             }
           },
           {
-            "jugador": "Cristian",
-            "position": "POR",
-            "g": 0.0,
-            "a": 0.0,
-            "r": 0.01,
-            "rp": 0.01,
-            "fc": 0.23,
-            "fr": 0.12,
-            "t": 0.02,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 0.86,
-              "a": 0.62,
-              "r": 7.3,
-              "rp": 2.6,
-              "fc": 11.09,
-              "fr": 11.03,
-              "t": 1.97
-            }
-          },
-          {
-            "jugador": "Mouctar Diakhaby",
-            "position": "DFC",
-            "g": 0.04,
-            "a": 0.01,
-            "r": 0.37,
-            "rp": 0.1,
-            "fc": 1.26,
-            "fr": 0.61,
-            "t": 0.27,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 0.86,
-              "a": 0.62,
-              "r": 7.3,
-              "rp": 2.6,
-              "fc": 11.09,
-              "fr": 11.03,
-              "t": 1.97
-            }
-          },
-          {
-            "jugador": "Dimitri Foulquier",
-            "position": "LD",
-            "g": 0.03,
+            "jugador": "Dani Gómez",
+            "position": "DC",
+            "g": 0.21,
             "a": 0.07,
-            "r": 0.44,
-            "rp": 0.13,
-            "fc": 1.07,
-            "fr": 0.94,
-            "t": 0.2,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 0.86,
-              "a": 0.62,
-              "r": 7.3,
-              "rp": 2.6,
-              "fc": 11.09,
-              "fr": 11.03,
-              "t": 1.97
-            }
-          },
-          {
-            "jugador": "Gaya",
-            "position": "LD",
-            "g": 0.03,
-            "a": 0.07,
-            "r": 0.44,
-            "rp": 0.13,
-            "fc": 1.07,
-            "fr": 0.94,
-            "t": 0.2,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 0.86,
-              "a": 0.62,
-              "r": 7.3,
-              "rp": 2.6,
-              "fc": 11.09,
-              "fr": 11.03,
-              "t": 1.97
-            }
-          },
-          {
-            "jugador": "Pablo Maffeo",
-            "position": "LD",
-            "g": 0.03,
-            "a": 0.07,
-            "r": 0.44,
-            "rp": 0.13,
-            "fc": 1.07,
-            "fr": 0.94,
-            "t": 0.2,
-            "min": 76.0,
-            "tit": 0.74,
-            "sample_minutes": 0,
-            "sample_quality": "sin_muestra_individual",
-            "source": "Modelo · rol + predicción de equipo",
-            "evidence_type": "model_estimate",
-            "prediction_kind": "role_team_residual_allocation",
-            "team_prediction_totals": {
-              "g": 0.86,
-              "a": 0.62,
-              "r": 7.3,
-              "rp": 2.6,
-              "fc": 11.09,
-              "fr": 11.03,
-              "t": 1.97
-            }
-          },
-          {
-            "jugador": "Filip Ugrinic",
-            "position": "MCD",
-            "g": 0.05,
-            "a": 0.05,
-            "r": 0.55,
-            "rp": 0.17,
-            "fc": 1.41,
-            "fr": 1.1,
-            "t": 0.24,
-            "min": 76.0,
-            "tit": 0.74,
+            "r": 1.47,
+            "rp": 0.57,
+            "fc": 0.99,
+            "fr": 1.35,
+            "t": 0.1,
+            "min": 82.0,
+            "tit": 0.88,
             "sample_minutes": 0,
             "sample_quality": "sin_muestra_individual",
             "source": "Modelo · rol + predicción de equipo",
@@ -1509368,24 +1509371,24 @@
         ],
         "best_props": [
           {
-            "jugador": "Giuliano Simeone",
+            "jugador": "Julián Alvarez",
             "lado": "local",
-            "score": 4.6,
-            "motivo": "76 min · 3.5 remates · 1.4 a puerta",
+            "score": 6.03,
+            "motivo": "82 min · 3.5 remates · 1.4 a puerta",
             "tipo": "ventaja_estadistica_sin_cuota"
           },
           {
-            "jugador": "Arnau Ortiz",
+            "jugador": "Samuel Lino",
             "lado": "local",
-            "score": 3.8,
-            "motivo": "76 min · 2.8 remates · 1.1 a puerta",
+            "score": 4.84,
+            "motivo": "82 min · 2.8 remates · 1.1 a puerta",
             "tipo": "ventaja_estadistica_sin_cuota"
           },
           {
-            "jugador": "Ademola Lookman",
+            "jugador": "Antoine Griezmann",
             "lado": "local",
-            "score": 3.78,
-            "motivo": "76 min · 2.8 remates · 1.1 a puerta",
+            "score": 4.16,
+            "motivo": "82 min · 2.4 remates · 0.9 a puerta",
             "tipo": "ventaja_estadistica_sin_cuota"
           }
         ],
@@ -1509398,8 +1509401,8 @@
           "positions_players": 22,
           "score": 1.0,
           "numeric_props_source": "pending_real_data",
-          "predicted_player_props": 22,
           "real_player_props": 0,
+          "predicted_player_props": 22,
           "model_player_props": 22,
           "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real"
         },
@@ -1509408,14 +1509411,14 @@
             "jugador": "Pablo Barrios",
             "estado": "lesión",
             "detalle": "Pablo Barrios (lesión: muscular)",
-            "source": "Gemini",
+            "source": "estimación del proveedor",
             "official": false
           },
           {
             "jugador": "Reinildo",
             "estado": "rotación",
             "detalle": "Reinildo (rotación: decisión técnica)",
-            "source": "Gemini",
+            "source": "estimación del proveedor",
             "official": false
           }
         ],
@@ -1509424,41 +1509427,42 @@
             "jugador": "Hugo Duro",
             "estado": "lesión",
             "detalle": "Hugo Duro (lesión: sóleo)",
-            "source": "Gemini",
+            "source": "estimación del proveedor",
             "official": false
           },
           {
             "jugador": "Gayà",
             "estado": "lesión",
             "detalle": "Gayà (lesión: isquiotibiales)",
-            "source": "Gemini",
+            "source": "estimación del proveedor",
             "official": false
           },
           {
             "jugador": "Diakhaby",
             "estado": "lesión",
             "detalle": "Diakhaby (lesión: rodilla)",
-            "source": "Gemini",
+            "source": "estimación del proveedor",
             "official": false
           },
           {
             "jugador": "Fran Pérez",
             "estado": "lesión",
             "detalle": "Fran Pérez (lesión: espalda)",
-            "source": "Gemini",
+            "source": "estimación del proveedor",
             "official": false
           }
         ],
         "provider": "Gemini",
-        "model": "gemini-3-flash-preview",
-        "generated_at": "2026-12-13T09:58:51.667185+00:00",
-        "ts": "2026-12-13T09:58:51.667185+00:00",
-        "fuente": "Estimación T-3h · once previo + señales de medios no integradas (fallback)",
+        "model": "gemini-3.6-flash",
+        "generated_at": "2026-12-13T11:28:43.528081+01:00",
+        "ts": "2026-12-13T11:28:43.528081+01:00",
+        "fuente": "T-151m · medios recientes para ambos equipos + continuidad oficial + IA",
         "input_fingerprint": "dd1d29cc02706367",
         "probable_refresh_windows": {
-          "T-3h": "2026-12-13T10:58:51.667185+01:00"
+          "T-3h": "2026-12-13T10:58:51.667185+01:00",
+          "T-151m": "2026-12-13T11:28:43.528081+01:00"
         },
-        "probable_refresh_window_last": "T-3h",
+        "probable_refresh_window_last": "T-151m",
         "prefinal_attempt_at": "2026-12-13T10:58:51.667185+01:00",
         "media_sources": [
           {
@@ -1509474,14 +1509478,15 @@
             ],
             "evidence_level": "trusted_media_recent",
             "evidence_rank": 2,
-            "search_query": "atletico madrid valencia (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")"
+            "search_query": "atletico madrid valencia (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")",
+            "resolved_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVkoyT1lYYkNlQlhGY1Nrc1BWenJzSjBQMk5QOFFSM3Y5WEdFRjFfMzRkY2l5M19LU084UERGUHk4WGp6UXZQdjJoR1FZYndua0xUckhxdWZFZE5KOGM5TkdhVnVvcGpieW5HU3h1ZWp3STl1NVpEZ3FEejFkTEpGTXdmX2tWUEh2d21uX1ZVbU1rakdJZWZrcXpkMWZsUDh2S2Z4MHJHWDNQdUs0UlRyQ3IyOTRSdjZubC1R0gHPAUFVX3lxTE05XzJqNEF3Uno3WnFxd3VTcjB3bWwtamlhaVZkcU1pQ04zOTZkR3Y3TU11YWttdHRubHZCZkliQW9WVXdwRXkxcXVCX3JselZiSkozbkFFSUhDUzc3cVRJYy1pMWt2ZmhReUxOb2w3REI2cUVxMGxsRmZDOTNzQk1HY19uYjZ5clI2QkNPOUVrdnJxOEVLUW1uMzEtbnhlS2w4SzQxSV9hMTc2R1BnUThiMkh5X0xNRHlUbUhDS3pKbVZFR3dpRnE5eUpSdFJlZw?oc=5&hl=es-419&gl=US&ceid=US:es-419"
           },
           {
-            "source": "ElDesmarque",
-            "title": "Posibles alineaciones de Atlético de Madrid y Valencia CF para la Jornada 16 de LALIGA EASports - El Desmarque",
-            "published_at": "2026-12-11T06:17:55+00:00",
-            "snippet": "Posibles alineaciones de Atlético de Madrid y Valencia CF para la Jornada 16 de LALIGA EASports El Desmarque",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSk1QZS1YaXBBcnJPcXZPd1JVTmVPSDl6V2c4bU9xc0VuMXUyeTlPMjB4YXhUTG45U1B1ZVdLa3poMzJrdjZwd2tCOVV3R1JBcUZwNnJfZ0hWVWFJc3MwU2lpSnpGOVo0aXJVU2k5NW5IMndrZ3dRMW83VTRMbHNsY0JSRVFsZnQ3ODJZTWxWbkhzYUgtcUw1TzZkM0VYOVVlVDFhdkZxZXZxenNtSEY5Mk16aHpqdw?oc=5",
+            "source": "AS",
+            "title": "Alineación posible del Atlético ante el Valencia hoy en LaLiga EA Sports - Diario AS",
+            "published_at": "2026-12-13T09:56:07+00:00",
+            "snippet": "Alineación posible del Atlético ante el Valencia hoy en LaLiga EA Sports Diario AS",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnVTQUJybnoyS0tvbnA3QmhuUl9UV016Y05UdS15eEV6cDVTYmxONWZ1VFM0Rk9JZ2ozSHZ5Rjl1clRPYU5FUS1nZjA5RS1DRE9pNi04VzdnOUlSbWJrQmNNN05HaTBGMC1MaWVmaTl2cXQ0b28tVU10Y1hQNHhRXzFmU1NJbjVtMHdR0gGfAUFVX3lxTFBNdUItUW5Qakg2ZnhhZENtODRZNTVTMWJBSDJaeDMzVlBwNld6Rl95bm5uVkVyeTNadmZ6Z1JwRlVVZERVeW51WUhpTDVvQi14MHdBdEM4aDY0amxsVnRld2laVTN4YUdGQ0J6NFBMbFlDcDhIaTdfY01pb0ZEODJMaFc4bnBLaUItTEpEWU01cUVkQkpiVHBBeGcwWWlPNA?oc=5",
             "role": "probable_lineup_evidence",
             "covered_sides": [
               "local",
@@ -1509489,7 +1509494,8 @@
             ],
             "evidence_level": "trusted_media_recent",
             "evidence_rank": 2,
-            "search_query": "atletico madrid valencia (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")"
+            "search_query": "atletico madrid valencia (\"alineación posible\" OR \"alineación probable\" OR \"once probable\" OR \"posibles alineaciones\")",
+            "resolved_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnVTQUJybnoyS0tvbnA3QmhuUl9UV016Y05UdS15eEV6cDVTYmxONWZ1VFM0Rk9JZ2ozSHZ5Rjl1clRPYU5FUS1nZjA5RS1DRE9pNi04VzdnOUlSbWJrQmNNN05HaTBGMC1MaWVmaTl2cXQ0b28tVU10Y1hQNHhRXzFmU1NJbjVtMHdR0gGfAUFVX3lxTFBNdUItUW5Qakg2ZnhhZENtODRZNTVTMWJBSDJaeDMzVlBwNld6Rl95bm5uVkVyeTNadmZ6Z1JwRlVVZERVeW51WUhpTDVvQi14MHdBdEM4aDY0amxsVnRld2laVTN4YUdGQ0J6NFBMbFlDcDhIaTdfY01pb0ZEODJMaFc4bnBLaUItTEpEWU01cUVkQkpiVHBBeGcwWWlPNA?oc=5&hl=es-419&gl=US&ceid=US:es-419"
           }
         ],
         "lineup_evidence": {
@@ -1509513,10 +1509519,10 @@
                 "evidence_rank": 2
               },
               {
-                "source": "ElDesmarque",
-                "title": "Posibles alineaciones de Atlético de Madrid y Valencia CF para la Jornada 16 de LALIGA EASports - El Desmarque",
-                "published_at": "2026-12-11T06:17:55+00:00",
-                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSk1QZS1YaXBBcnJPcXZPd1JVTmVPSDl6V2c4bU9xc0VuMXUyeTlPMjB4YXhUTG45U1B1ZVdLa3poMzJrdjZwd2tCOVV3R1JBcUZwNnJfZ0hWVWFJc3MwU2lpSnpGOVo0aXJVU2k5NW5IMndrZ3dRMW83VTRMbHNsY0JSRVFsZnQ3ODJZTWxWbkhzYUgtcUw1TzZkM0VYOVVlVDFhdkZxZXZxenNtSEY5Mk16aHpqdw?oc=5",
+                "source": "AS",
+                "title": "Alineación posible del Atlético ante el Valencia hoy en LaLiga EA Sports - Diario AS",
+                "published_at": "2026-12-13T09:56:07+00:00",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnVTQUJybnoyS0tvbnA3QmhuUl9UV016Y05UdS15eEV6cDVTYmxONWZ1VFM0Rk9JZ2ozSHZ5Rjl1clRPYU5FUS1nZjA5RS1DRE9pNi04VzdnOUlSbWJrQmNNN05HaTBGMC1MaWVmaTl2cXQ0b28tVU10Y1hQNHhRXzFmU1NJbjVtMHdR0gGfAUFVX3lxTFBNdUItUW5Qakg2ZnhhZENtODRZNTVTMWJBSDJaeDMzVlBwNld6Rl95bm5uVkVyeTNadmZ6Z1JwRlVVZERVeW51WUhpTDVvQi14MHdBdEM4aDY0amxsVnRld2laVTN4YUdGQ0J6NFBMbFlDcDhIaTdfY01pb0ZEODJMaFc4bnBLaUItTEpEWU01cUVkQkpiVHBBeGcwWWlPNA?oc=5",
                 "evidence_level": "trusted_media_recent",
                 "evidence_rank": 2
               }
@@ -1509534,10 +1509540,10 @@
                 "evidence_rank": 2
               },
               {
-                "source": "ElDesmarque",
-                "title": "Posibles alineaciones de Atlético de Madrid y Valencia CF para la Jornada 16 de LALIGA EASports - El Desmarque",
-                "published_at": "2026-12-11T06:17:55+00:00",
-                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSk1QZS1YaXBBcnJPcXZPd1JVTmVPSDl6V2c4bU9xc0VuMXUyeTlPMjB4YXhUTG45U1B1ZVdLa3poMzJrdjZwd2tCOVV3R1JBcUZwNnJfZ0hWVWFJc3MwU2lpSnpGOVo0aXJVU2k5NW5IMndrZ3dRMW83VTRMbHNsY0JSRVFsZnQ3ODJZTWxWbkhzYUgtcUw1TzZkM0VYOVVlVDFhdkZxZXZxenNtSEY5Mk16aHpqdw?oc=5",
+                "source": "AS",
+                "title": "Alineación posible del Atlético ante el Valencia hoy en LaLiga EA Sports - Diario AS",
+                "published_at": "2026-12-13T09:56:07+00:00",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnVTQUJybnoyS0tvbnA3QmhuUl9UV016Y05UdS15eEV6cDVTYmxONWZ1VFM0Rk9JZ2ozSHZ5Rjl1clRPYU5FUS1nZjA5RS1DRE9pNi04VzdnOUlSbWJrQmNNN05HaTBGMC1MaWVmaTl2cXQ0b28tVU10Y1hQNHhRXzFmU1NJbjVtMHdR0gGfAUFVX3lxTFBNdUItUW5Qakg2ZnhhZENtODRZNTVTMWJBSDJaeDMzVlBwNld6Rl95bm5uVkVyeTNadmZ6Z1JwRlVVZERVeW51WUhpTDVvQi14MHdBdEM4aDY0amxsVnRld2laVTN4YUdGQ0J6NFBMbFlDcDhIaTdfY01pb0ZEODJMaFc4bnBLaUItTEpEWU01cUVkQkpiVHBBeGcwWWlPNA?oc=5",
                 "evidence_level": "trusted_media_recent",
                 "evidence_rank": 2
               }
@@ -1509545,7 +1509551,7 @@
           }
         },
         "evidence_scope": "trusted_media_both_sides",
-        "phase": "pre_final_estimate",
+        "phase": "same_day_probable",
         "lineup_kind": "roster_reconstructed",
         "prefinal_refresh_at": "2026-12-13T10:58:51.667185+01:00",
         "source_quality": "roster_grounded",
@@ -1509565,32 +1509571,37 @@
           },
           "fuente": "goles+asistencias reales de la temporada · informativo, no altera la probabilidad"
         },
-        "current_squad_validated_at": "2026-12-13T11:03:50.392747+01:00",
+        "current_squad_validated_at": "2026-12-13T11:29:42.910385+01:00",
         "current_squad_conflicts": {
           "local": [
-            "Giménez",
-            "Azpilicueta",
-            "Samuel Lino",
-            "De Paul",
-            "Gallagher",
-            "Griezmann",
-            "Sorloth"
+            "José María Giménez",
+            "Javi Galán",
+            "Rodrigo De Paul",
+            "Conor Gallagher",
+            "Antoine Griezmann",
+            "Samuel Lino"
           ],
           "visitante": [
-            "Mamardashvili",
+            "Giorgi Mamardashvili",
             "Thierry Correia",
-            "Mosquera",
-            "Guillamón",
-            "Almeida",
+            "Cristhian Mosquera",
+            "Javi Guerra",
+            "André Almeida",
             "Dani Gómez"
           ]
         },
-        "critical_probable_checked_at": "2026-12-13T11:04:09.180963+01:00",
-        "critical_media_fingerprint": "f03a7c09ed522be7",
-        "critical_media_fingerprint_previous": "f03a7c09ed522be7",
+        "critical_probable_checked_at": "2026-12-13T11:28:43.528081+01:00",
+        "critical_media_fingerprint": "2b62f49e165c7a6a",
+        "critical_media_fingerprint_previous": "2b62f49e165c7a6a",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
-        "player_props_lineup_status": "estimado"
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
+        "player_props_lineup_status": "probable",
+        "position_source": "model_unverified",
+        "position_history_supported": 0,
+        "position_history_overrides": 0,
+        "position_history_evidence": [],
+        "source_updated_at": "2026-12-13T11:28:43.528081+01:00",
+        "critical_probable_generated_at": "2026-12-13T11:28:43.528081+01:00"
       },
       "ai_attempts": {
         "preview": "2026-12-13T09:58:51.667185+00:00",
@@ -1509638,7 +1509649,7 @@
           "wind_kmh": 2.1,
           "weather_code": 0
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1509712,7 +1509723,7 @@
           "weather": true,
           "market_odds": false
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1509751,7 +1509762,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "state_simulation": {
         "method": "monte_carlo_5min_game_state_v1",
@@ -1510592,23 +1510603,23 @@
         "evidence": "baja",
         "home": {
           "key_players": 11,
-          "expected_minutes_avg": 76.0,
-          "starter_probability_avg_pct": 74,
-          "attack_presence_index": 20.49,
+          "expected_minutes_avg": 82.0,
+          "starter_probability_avg_pct": 88,
+          "attack_presence_index": 26.29,
           "listed_absences": 2,
           "official_absences": 0,
           "confidence_penalty_pp": 1.4
         },
         "away": {
           "key_players": 11,
-          "expected_minutes_avg": 76.0,
-          "starter_probability_avg_pct": 74,
-          "attack_presence_index": 9.39,
+          "expected_minutes_avg": 82.0,
+          "starter_probability_avg_pct": 88,
+          "attack_presence_index": 12.04,
           "listed_absences": 4,
           "official_absences": 0,
           "confidence_penalty_pp": 4.2
         },
-        "attack_presence_edge": 11.1,
+        "attack_presence_edge": 14.25,
         "confidence_penalty_pp": 10.6,
         "probability_adjustment": "not_applied",
         "method": "actualización intradía de minutos/producción/bajas; no altera 1X2 puro sin gate histórico"
@@ -1510628,11 +1510639,11 @@
         "football_data": "564787"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "current_squads": {
@@ -1511038,7 +1511049,7 @@
         }
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 140,
@@ -1511047,7 +1511058,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1511090,7 +1511101,7 @@
           "lineup_probable": {
             "state": "estimated",
             "required": true,
-            "checked_at": "2026-12-13T09:58:51.667185+00:00",
+            "checked_at": "2026-12-13T11:28:43.528081+01:00",
             "source": "Gemini",
             "detail": "solo estimación",
             "freshness_known": true,
@@ -1512260,7 +1512271,7 @@
           "modelProb": 0.5413,
           "edge": -0.069,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "ou25",
@@ -1512269,7 +1512280,7 @@
           "modelProb": 0.4587,
           "edge": -0.0825,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1513823,11 +1513834,11 @@
         "ts": "2026-12-11T16:34:52.644678+00:00",
         "fuente": "Motor estadístico local",
         "input_fingerprint": "3cd6e0ba6d7a0cb5",
-        "critical_probable_checked_at": "2026-12-13T11:04:09.180963+01:00",
+        "critical_probable_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "critical_media_fingerprint": "4f53cda18c2baa0c",
         "critical_media_fingerprint_previous": "4f53cda18c2baa0c",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "lineup_impact": {
@@ -1513947,7 +1513958,7 @@
           "weather": true,
           "market_odds": true
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1513986,7 +1513997,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_snapshot": {
         "generated_at": "2026-12-11T17:34:52.644678+01:00",
@@ -1514861,7 +1514872,7 @@
           "wind_kmh": 3.7,
           "weather_code": 0
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1516274,11 +1516285,11 @@
         "football_data_uk": "1621741880"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "current_squads": {
@@ -1516287,7 +1516298,7 @@
         "visitante": null
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 141,
@@ -1516296,7 +1516307,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1517327,7 +1517338,7 @@
           "modelProb": 0.6361,
           "edge": -0.054,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "ou25",
@@ -1517336,7 +1517347,7 @@
           "modelProb": 0.3639,
           "edge": -0.083,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1518471,7 +1518482,7 @@
         "source_updated_at": "2026-12-13T11:04:09.180963+01:00",
         "critical_probable_generated_at": "2026-12-13T11:04:09.180963+01:00",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "ai_attempts": {
@@ -1518520,7 +1518531,7 @@
           "wind_kmh": 6.1,
           "weather_code": 1
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1518594,7 +1518605,7 @@
           "weather": true,
           "market_odds": false
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1518633,7 +1518644,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "state_simulation": {
         "method": "monte_carlo_5min_game_state_v1",
@@ -1519510,11 +1519521,11 @@
         "football_data": "564781"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "current_squads": {
@@ -1519913,7 +1519924,7 @@
         }
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 140,
@@ -1519922,7 +1519933,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1521148,7 +1521159,7 @@
           "modelProb": 0.5159,
           "edge": 0.2795,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1521164,7 +1521175,7 @@
           "modelProb": 0.4841,
           "edge": -0.2836,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1522743,7 +1522754,7 @@
         "source_updated_at": "2026-12-13T11:04:09.180963+01:00",
         "critical_probable_generated_at": "2026-12-13T11:04:09.180963+01:00",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "lineup_impact": {
@@ -1522863,7 +1522874,7 @@
           "weather": true,
           "market_odds": true
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1522902,7 +1522913,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_snapshot": {
         "generated_at": "2026-12-11T17:34:52.644678+01:00",
@@ -1523774,7 +1523785,7 @@
           "wind_kmh": 4.8,
           "weather_code": 0
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1525187,11 +1525198,11 @@
         "football_data_uk": "569445591"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "current_squads": {
@@ -1525200,7 +1525211,7 @@
         "visitante": null
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 141,
@@ -1525209,7 +1525220,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1525242,7 +1525253,7 @@
           },
           "absences": {
             "state": "ok",
-            "required": false,
+            "required": true,
             "checked_at": "2026-12-13T11:04:04.000558+01:00",
             "source": "API-Football",
             "detail": "fixture_not_found",
@@ -1526411,7 +1526422,7 @@
           "modelProb": 0.6415,
           "edge": 0.0265,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "ou25",
@@ -1526420,7 +1526431,7 @@
           "modelProb": 0.3585,
           "edge": -0.2078,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1528005,7 +1528016,7 @@
         "source_updated_at": "2026-12-13T11:04:09.180963+01:00",
         "critical_probable_generated_at": "2026-12-13T11:04:09.180963+01:00",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "lineup_impact": {
@@ -1528125,7 +1528136,7 @@
           "weather": true,
           "market_odds": true
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1528164,7 +1528175,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_snapshot": {
         "generated_at": "2026-12-11T17:34:52.644678+01:00",
@@ -1529034,7 +1529045,7 @@
           "wind_kmh": 5.5,
           "weather_code": 1
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1530447,11 +1530458,11 @@
         "football_data_uk": "312988639"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "current_squads": {
@@ -1530460,7 +1530471,7 @@
         "visitante": null
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 141,
@@ -1530469,7 +1530480,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1530502,7 +1530513,7 @@
           },
           "absences": {
             "state": "ok",
-            "required": false,
+            "required": true,
             "checked_at": "2026-12-13T11:04:04.000558+01:00",
             "source": "API-Football",
             "detail": "fixture_not_found",
@@ -1531531,7 +1531542,7 @@
           "modelProb": 0.6469,
           "edge": 0.119,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "ou25",
@@ -1531540,7 +1531551,7 @@
           "modelProb": 0.3531,
           "edge": -0.234,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1532671,7 +1532682,7 @@
         "source_updated_at": "2026-12-13T11:04:09.180963+01:00",
         "critical_probable_generated_at": "2026-12-13T11:04:09.180963+01:00",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "ai_attempts": {
@@ -1532719,7 +1532730,7 @@
           "wind_kmh": 1.4,
           "weather_code": 3
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1532793,7 +1532804,7 @@
           "weather": true,
           "market_odds": false
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1532832,7 +1532843,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "official_context": {
         "referee": "Luis Bestard Servera",
@@ -1533715,11 +1533726,11 @@
         "football_data": "564786"
       },
       "operational_checks": {
-        "weather_checked_at": "2026-12-13T11:21:31.562643+01:00",
+        "weather_checked_at": "2026-12-13T11:28:27.355582+01:00",
         "weather_check_result": "ok",
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "current_squads": {
@@ -1534097,7 +1534108,7 @@
         }
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 140,
@@ -1534106,7 +1534117,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1535310,7 +1535321,7 @@
           "modelProb": 0.4916,
           "edge": -0.012,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "ou25",
@@ -1535319,7 +1535330,7 @@
           "modelProb": 0.5084,
           "edge": -0.1255,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1536872,7 +1536883,7 @@
         "critical_media_fingerprint": "4f53cda18c2baa0c",
         "critical_media_fingerprint_previous": "4f53cda18c2baa0c",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "lineup_impact": {
@@ -1536992,7 +1537003,7 @@
           "weather": true,
           "market_odds": true
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1537031,7 +1537042,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_snapshot": {
         "generated_at": "2026-12-11T17:34:52.644678+01:00",
@@ -1537902,7 +1537913,7 @@
           "wind_kmh": 3.4,
           "weather_code": 45
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1538741,11 +1538752,11 @@
       "operational_checks": {
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 141,
@@ -1538754,7 +1538765,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1539803,7 +1539814,7 @@
           "modelProb": 0.4232,
           "edge": 0.317,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1539819,7 +1539830,7 @@
           "modelProb": 0.5768,
           "edge": -0.202,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+          "prediction_refreshed_at": "2026-12-13T11:29:55.495717+01:00"
         },
         {
           "market": "1x2",
@@ -1540883,7 +1540894,7 @@
         "critical_media_fingerprint": "ab0eda81d8cfe54b",
         "critical_media_fingerprint_previous": "ab0eda81d8cfe54b",
         "player_props_source": "Predictivo híbrido · 0/22 con muestra individual real",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_lineup_status": "estimado"
       },
       "ai_attempts": {
@@ -1540931,7 +1540942,7 @@
           "wind_kmh": 3.1,
           "weather_code": 0
         },
-        "applied_at": "2026-12-13T11:23:01.212396+01:00",
+        "applied_at": "2026-12-13T11:29:55.495717+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1542171,7 +1542182,7 @@
           "weather": true,
           "market_odds": false
         },
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "prediction_factors": [
         {
@@ -1542210,7 +1542221,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-13T11:23:01.212396+01:00"
+        "refreshed_at": "2026-12-13T11:29:55.495717+01:00"
       },
       "state_simulation": {
         "method": "monte_carlo_5min_game_state_v1",
@@ -1543463,11 +1543474,11 @@
       "operational_checks": {
         "absences_checked_at": "2026-12-13T11:04:04.000558+01:00",
         "absences_check_result": "fixture_not_found",
-        "player_props_checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "player_props_checked_at": "2026-12-13T11:28:43.528081+01:00",
         "player_props_check_result": "complete_hybrid"
       },
       "matchday_player_rates": {
-        "checked_at": "2026-12-13T11:09:33.228801+01:00",
+        "checked_at": "2026-12-13T11:28:43.528081+01:00",
         "source": "API-Football · players",
         "season": 2026,
         "league_id": 140,
@@ -1543476,7 +1543487,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-13T11:23:01.212396+01:00",
+        "checked_at": "2026-12-13T11:29:55.495717+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1906069,7 +1906080,7 @@
       "policy": "TTL dinámico por kickoff y créditos restantes"
     },
     "current_squads": {
-      "checked_at": "2026-12-13T11:09:33.228801+01:00",
+      "checked_at": "2026-12-13T11:29:42.910385+01:00",
       "season_context": 2026,
       "scope": "LaLiga+Segunda completas; Champions/próximos por fallback",
       "roster_ttl_hours": 24,
@@ -1906080,7 +1906091,7 @@
       "stale_players_purged": 0,
       "players_added": 0,
       "players_metadata_updated": 0,
-      "lineup_conflicts": 0,
+      "lineup_conflicts": 12,
       "api_quota_remaining_before": 99,
       "api_quota_reserve": 30
     }
@@ -1906134,14 +1906145,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-12-13T11:23:05.170392+01:00",
+    "generated_at": "2026-12-13T11:29:59.362185+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 270,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-12-13T11:23:05.170392+01:00",
+        "available_at": "2026-12-13T11:29:59.362185+01:00",
         "coverage": {
           "covered": 270,
           "eligible": 270,
@@ -1906163,7 +1906174,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-12-13T11:23:05.170392+01:00",
+        "available_at": "2026-12-13T11:29:59.362185+01:00",
         "coverage": {
           "covered": 270,
           "eligible": 270,
@@ -1906184,7 +1906195,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-12-13T11:23:05.170392+01:00",
+        "available_at": "2026-12-13T11:29:59.362185+01:00",
         "coverage": {
           "covered": 234,
           "eligible": 270,
@@ -1906289,7 +1906300,7 @@
       {
         "feature": "lineups_absences_minutes",
         "source": "API-Football oficial + medios recientes + continuidad histórica + snapshots pre-match",
-        "available_at": "2026-12-13T11:04:09.180963+01:00",
+        "available_at": "2026-12-13T11:28:43.528081+01:00",
         "coverage": {
           "covered": 270,
           "eligible": 270,
@@ -1906310,7 +1906321,7 @@
       {
         "feature": "player_props",
         "source": "API-Football /players + XI probable/oficial; estimación trazable solo para huecos sin muestra",
-        "available_at": "2026-12-13T11:04:09.180963+01:00",
+        "available_at": "2026-12-13T11:28:43.528081+01:00",
         "coverage": {
           "covered": 9,
           "eligible": 270,
@@ -1906330,7 +1906341,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-12-13T11:23:05.170392+01:00",
+        "available_at": "2026-12-13T11:29:59.362185+01:00",
         "coverage": {
           "covered": 234,
           "eligible": 270,
