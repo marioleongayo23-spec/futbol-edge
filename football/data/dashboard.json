@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-19T22:22:16.141233+01:00",
+  "generated_at": "2026-12-19T22:35:47.549064+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "32",
@@ -1563014,7 +1563014,7 @@
         "football_data_uk": "2064161439"
       },
       "operational_checks": {
-        "fixture_checked_at": "2026-12-19T22:21:33.521655+01:00",
+        "fixture_checked_at": "2026-12-19T22:35:47.549064+01:00",
         "fixture_check_result": "not_found"
       },
       "current_squads": {
@@ -1563029,7 +1563029,7 @@
           "fixture": {
             "state": "ok",
             "required": true,
-            "checked_at": "2026-12-19T22:21:33.521655+01:00",
+            "checked_at": "2026-12-19T22:35:47.549064+01:00",
             "source": "football_data_uk",
             "detail": "not_found"
           },
@@ -1937989,7 +1937989,7 @@
       "daily_remaining": 99,
       "minute_limit": 10,
       "minute_remaining": 9,
-      "checked_at": "2026-12-19T21:21:37.418207+00:00",
+      "checked_at": "2026-12-19T21:35:52.558392+00:00",
       "policy": "polling prepartido prioritario + backoff por cuota restante"
     },
     "the_odds_api": {
@@ -1938065,14 +1938065,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-12-19T22:22:16.141233+01:00",
+    "generated_at": "2026-12-19T22:35:47.549064+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 261,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-12-19T22:22:16.141233+01:00",
+        "available_at": "2026-12-19T22:35:47.549064+01:00",
         "coverage": {
           "covered": 261,
           "eligible": 261,
@@ -1938094,7 +1938094,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-12-19T22:22:16.141233+01:00",
+        "available_at": "2026-12-19T22:35:47.549064+01:00",
         "coverage": {
           "covered": 261,
           "eligible": 261,
@@ -1938115,7 +1938115,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-12-19T22:22:16.141233+01:00",
+        "available_at": "2026-12-19T22:35:47.549064+01:00",
         "coverage": {
           "covered": 225,
           "eligible": 261,
@@ -1938261,7 +1938261,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-12-19T22:22:16.141233+01:00",
+        "available_at": "2026-12-19T22:35:47.549064+01:00",
         "coverage": {
           "covered": 225,
           "eligible": 261,
