@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-21T03:16:55.156806+01:00",
+  "generated_at": "2026-12-21T03:23:00.613016+01:00",
   "season": 2026,
   "quiniela": {
     "jornada": "32",
@@ -1593881,7 +1593881,7 @@
           "modelProb": 0.521,
           "edge": -0.0519,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+          "prediction_refreshed_at": "2026-12-21T03:23:00.613016+01:00"
         },
         {
           "market": "ou25",
@@ -1593890,7 +1593890,7 @@
           "modelProb": 0.479,
           "edge": -0.0898,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+          "prediction_refreshed_at": "2026-12-21T03:23:00.613016+01:00"
         },
         {
           "market": "1x2",
@@ -1595595,7 +1595595,7 @@
           "weather": true,
           "market_odds": true
         },
-        "refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+        "refreshed_at": "2026-12-21T03:23:00.613016+01:00"
       },
       "prediction_factors": [
         {
@@ -1595634,7 +1595634,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+        "refreshed_at": "2026-12-21T03:23:00.613016+01:00"
       },
       "prediction_snapshot": {
         "generated_at": "2026-12-18T14:53:27.192097+01:00",
@@ -1596505,7 +1596505,7 @@
           "wind_kmh": 15.1,
           "weather_code": 61
         },
-        "applied_at": "2026-12-21T03:16:55.156806+01:00",
+        "applied_at": "2026-12-21T03:23:00.613016+01:00",
         "reason": "condiciones dentro de umbrales neutros",
         "reasons": [],
         "multipliers": {
@@ -1597357,7 +1597357,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-21T03:16:55.156806+01:00",
+        "checked_at": "2026-12-21T03:23:00.613016+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1598408,7 +1598408,7 @@
           "modelProb": 0.5283,
           "edge": 0.119,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+          "prediction_refreshed_at": "2026-12-21T03:23:00.613016+01:00"
         },
         {
           "market": "ou25",
@@ -1598417,7 +1598417,7 @@
           "modelProb": 0.4717,
           "edge": -0.212,
           "weather_adjusted": true,
-          "prediction_refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+          "prediction_refreshed_at": "2026-12-21T03:23:00.613016+01:00"
         },
         {
           "market": "1x2",
@@ -1599461,7 +1599461,7 @@
           "wind_kmh": 18.7,
           "weather_code": 51
         },
-        "applied_at": "2026-12-21T03:16:55.156806+01:00",
+        "applied_at": "2026-12-21T03:23:00.613016+01:00",
         "reason": null,
         "reasons": [
           "lluvia probable/intensa"
@@ -1599537,7 +1599537,7 @@
           "weather": true,
           "market_odds": false
         },
-        "refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+        "refreshed_at": "2026-12-21T03:23:00.613016+01:00"
       },
       "prediction_factors": [
         {
@@ -1599581,7 +1599581,7 @@
         "label": "Pronóstico publicable",
         "reasons": [],
         "policy": "abstención automática por incertidumbre o falta de evidencia",
-        "refreshed_at": "2026-12-21T03:16:55.156806+01:00"
+        "refreshed_at": "2026-12-21T03:23:00.613016+01:00"
       },
       "state_simulation": {
         "method": "monte_carlo_5min_game_state_v1",
@@ -1600854,7 +1600854,7 @@
         "visitante": []
       },
       "prediction_live_refresh": {
-        "checked_at": "2026-12-21T03:16:55.156806+01:00",
+        "checked_at": "2026-12-21T03:23:00.613016+01:00",
         "cadence_target_minutes": 5,
         "model_retrained": false,
         "pure_model_probs_changed": false,
@@ -1935423,14 +1935423,14 @@
     }
   },
   "feature_truth_table": {
-    "generated_at": "2026-12-21T03:16:55.156806+01:00",
+    "generated_at": "2026-12-21T03:23:00.613016+01:00",
     "principle": "candidate -> leakage-safe snapshot -> walk-forward -> compare vs accepted engine + no-vig market -> promote only on improvement",
     "eligible_matches": 256,
     "features": [
       {
         "feature": "dixon_coles_score_model",
         "source": "Resultados históricos reales · Football-Data/API-Football + score model Dixon-Coles",
-        "available_at": "2026-12-21T03:16:55.156806+01:00",
+        "available_at": "2026-12-21T03:23:00.613016+01:00",
         "coverage": {
           "covered": 256,
           "eligible": 256,
@@ -1935452,7 +1935452,7 @@
       {
         "feature": "elo",
         "source": "Resultados históricos reales transformados en rating Elo",
-        "available_at": "2026-12-21T03:16:55.156806+01:00",
+        "available_at": "2026-12-21T03:23:00.613016+01:00",
         "coverage": {
           "covered": 256,
           "eligible": 256,
@@ -1935473,7 +1935473,7 @@
       {
         "feature": "team_stat_model",
         "source": "football-data.co.uk · históricos de remates, SOT, córners, faltas y tarjetas",
-        "available_at": "2026-12-21T03:16:55.156806+01:00",
+        "available_at": "2026-12-21T03:23:00.613016+01:00",
         "coverage": {
           "covered": 220,
           "eligible": 256,
@@ -1935619,7 +1935619,7 @@
       {
         "feature": "tactical_matchup",
         "source": "Perfiles observados casa/fuera derivados de football-data.co.uk",
-        "available_at": "2026-12-21T03:16:55.156806+01:00",
+        "available_at": "2026-12-21T03:23:00.613016+01:00",
         "coverage": {
           "covered": 220,
           "eligible": 256,
